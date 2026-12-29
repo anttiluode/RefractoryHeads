@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Artificial EEG: refractory heads in Qwen3-1.7B</title>
+<style>
+  :root { --bg:#0b0d10; --panel:#12151a; --line:#232830; --ink:#d8dde4; --dim:#7d8794; --a:#ffb547; --b:#5ec8ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { padding:14px 20px 6px; }
+  h1 { font-size:17px; margin:0 0 2px; font-weight:600; }
+  header p { margin:0; color:var(--dim); max-width:980px; }
+  .bar { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; padding:10px 20px; border-bottom:1px solid var(--line); }
+  .bar label { color:var(--dim); font-size:12px; display:flex; gap:6px; align-items:center; }
+  select, button { background:var(--panel); color:var(--ink); border:1px solid var(--line); border-radius:6px; padding:5px 9px; font:inherit; }
+  button { cursor:pointer; min-width:34px; }
+  button.on { border-color:var(--a); color:var(--a); }
+  input[type=range] { accent-color:var(--a); }
+  #scrub { flex:1; min-width:220px; }
+  #tlabel { font-variant-numeric:tabular-nums; color:var(--dim); min-width:90px; }
+  main { display:grid; grid-template-columns:1fr 1fr; gap:14px; padding:14px 20px 20px; }
+  @media (max-width:1000px) { main { grid-template-columns:1fr; } }
+  .col { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:12px; display:flex; flex-direction:column; gap:10px; min-width:0; }
+  .colhead { display:flex; gap:10px; align-items:center; }
+  .tag { font-weight:700; width:20px; height:20px; border-radius:50%; display:grid; place-items:center; color:#000; font-size:12px; flex:none; }
+  .colhead select { flex:1; min-width:0; }
+  .stats { display:flex; gap:14px; flex-wrap:wrap; font-size:12px; color:var(--dim); font-variant-numeric:tabular-nums; }
+  .stats b { color:var(--ink); font-weight:600; }
+  .viz { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:10px; }
+  canvas { display:block; width:100%; background:#07090b; border-radius:8px; }
+  .text { position:relative; height:var(--side, 300px); overflow:auto; font:13px/1.55 ui-monospace, "Cascadia Mono", Consolas, monospace; white-space:pre-wrap; word-break:break-word; padding:8px 10px; background:#07090b; border-radius:8px; color:#5c6570; }
+  .text span.past { color:#b9c1cb; }
+  .text span.now { color:#000; border-radius:3px; }
+  .text span.beat { box-shadow: inset 0 -2px 0 currentColor; }
+  .legend { font-size:12px; color:var(--dim); display:flex; justify-content:space-between; }
+  footer { padding:0 20px 24px; color:var(--dim); font-size:12px; max-width:1100px; }
+  footer p { margin:6px 0; }
+  kbd { border:1px solid var(--line); border-radius:4px; padding:0 4px; font-size:11px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Artificial EEG: 448 refractory attention heads in a working language model</h1>
+  <p>Each head of frozen Qwen3-1.7B (28 layers × 16 heads) was given the geometric neuron's rule: it beats only when it
+  has forgotten its last beat. These are the recorded beats, token by token, under different laws. Rings: layer 0 in the middle,
+  layer 27 at the edge. A dot lights when its head beats and fades with its memory (τ = 4 tokens).</p>
+</header>
+<div class="bar">
+  <label>Prompt <select id="prompt"></select></label>
+  <button id="back" title="Step back (←)">◀︎</button>
+  <button id="play" title="Play / pause (space)">▶︎</button>
+  <button id="fwd" title="Step forward (→)">▶︎|</button>
+  <button id="rev" title="Play backwards (R)">⇄</button>
+  <label>Speed <input id="speed" type="range" min="0" max="5" step="1" value="2"><span id="speedv"></span></label>
+  <button id="sound" title="Sonify: one tone per layer, loudness = how many of its heads beat (S)">♪ sound</button>
+  <input id="scrub" type="range" min="0" max="191" value="0">
+  <span id="tlabel"></span>
+</div>
+<main id="main"></main>
+<footer>
+  <p><b>Reading the views.</b> Rings: one dot per head; brightness is time since its last beat (e<sup>−Δt/4</sup>), so a lit ring is refractory. In the hearing arms the true memory also includes the heard setbacks, which the glow leaves out. Raster: time left to right,
+  448 rows (layer 0 at the bottom), white = beat; the trace above it is the fraction of all heads beating. Text: the generated tokens; the
+  current one is highlighted, underlined tokens are ones where more than 30% of heads beat.</p>
+  <p><b>What to look for.</b> Refractory alone: 448 independent clocks, about 10 tokens apart. Depth hearing +3: one beat in a layer silences the
+  next layer, so layers alternate. Depth hearing −3: avalanches that climb all 28 layers inside one token. Metronome: everything in phase.
+  River village: the clean run falls into a loop; compare the arms that escape it. Time hearing +0.8: the geometric neuron's own sign, heard one token late, clusters the heads: each beats every 16 tokens, and about three groups take turns every ~5 tokens.</p>
+  <p>Recorded data, no live model: <code>refractory.py</code>, <code>hear.py</code>, <code>hear_lag.py</code>; packed by <code>export_eeg.py</code>.
+  Keys: <kbd>space</kbd> play, <kbd>←</kbd><kbd>→</kbd> step, <kbd>R</kbd> reverse, <kbd>S</kbd> sound.</p>
+</footer>
+<script src="eeg_data.js"></script>
+<script>
+const D = window.EEG, L = D.L, H = D.H, N = L * H, TAU = 4;
+const SPEEDS = [0.5, 1, 3, 6, 12, 24];
+const COLORS = ["#ffb547", "#5ec8ff"];
+const state = { prompt: 1, t: 0, playing: false, dir: 1, speed: 3, sound: false, arms: ["refr05", "lag+0.8"] };
+const cache = {};
+
+function run(p, arm) {
+  const k = p + ":" + arm;
+  if (cache[k]) return cache[k];
+  const r = D.runs[k];
+  if (!r) return null;
+  const bytes = Uint8Array.from(atob(r.beats), c => c.charCodeAt(0));
+  const T = r.tokens.length, B = new Uint8Array(T * N);
+  for (let i = 0; i < T * N; i++) B[i] = (bytes[i >> 3] >> (7 - (i & 7))) & 1;
+  // memory m per head per token (rule: m = 1 on beat, decays e^(-1/tau)); for display
+  const M = new Float32Array(T * N), dec = Math.exp(-1 / TAU);
+  for (let t = 0; t < T; t++) for (let i = 0; i < N; i++)
+    M[t * N + i] = B[t * N + i] ? 1 : (t ? M[(t - 1) * N + i] * dec : 0);
+  const P = new Float32Array(T), PL = new Float32Array(T * L);
+  for (let t = 0; t < T; t++) { let s = 0;
+    for (let l = 0; l < L; l++) { let q = 0; for (let h = 0; h < H; h++) q += B[t * N + l * H + h]; PL[t * L + l] = q / H; s += q; }
+    P[t] = s / N; }
+  // stats after burn-in 32: rate, chi^2, adjacent-layer correlation, ISI CV (median)
+  const T0 = 32, n = T - T0;
+  let rate = 0; for (let t = T0; t < T; t++) rate += P[t]; rate /= n;
+  const varOf = a => { const m = a.reduce((x, y) => x + y, 0) / a.length; return a.reduce((x, y) => x + (y - m) ** 2, 0) / a.length; };
+  let vh = 0; const col = new Float32Array(n);
+  for (let i = 0; i < N; i++) { for (let t = T0; t < T; t++) col[t - T0] = B[t * N + i]; vh += varOf(col); }
+  vh /= N; const chi = vh > 0 ? varOf(Array.from(P.slice(T0))) / vh : 0;
+  const corr = (a, b) => { const ma = a.reduce((x, y) => x + y) / a.length, mb = b.reduce((x, y) => x + y) / b.length;
+    let sab = 0, sa = 0, sb = 0; for (let i = 0; i < a.length; i++) { sab += (a[i] - ma) * (b[i] - mb); sa += (a[i] - ma) ** 2; sb += (b[i] - mb) ** 2; }
+    return sa && sb ? sab / Math.sqrt(sa * sb) : NaN; };
+  let cs = 0, cn = 0;
+  for (let l = 0; l < L - 1; l++) { const a = [], b = []; for (let t = T0; t < T; t++) { a.push(PL[t * L + l]); b.push(PL[t * L + l + 1]); }
+    const c = corr(a, b); if (!isNaN(c)) { cs += c; cn++; } }
+  const cvs = [];
+  for (let i = 0; i < N; i++) { const ts = []; for (let t = T0; t < T; t++) if (B[t * N + i]) ts.push(t);
+    if (ts.length > 3) { const d = ts.slice(1).map((x, j) => x - ts[j]); const m = d.reduce((x, y) => x + y) / d.length;
+      cvs.push(Math.sqrt(varOf(d)) / m); } }
+  cvs.sort((a, b) => a - b);
+  // repeated 4-grams of tokens
+  const g = {}, grams = []; for (let t = 0; t + 3 < T; t++) { const s = r.tokens.slice(t, t + 4).join("\u0001"); grams.push(s); g[s] = (g[s] || 0) + 1; }
+  const rep = grams.filter(s => g[s] > 1).length / grams.length;
+  return cache[k] = { T, B, M, P, PL, tokens: r.tokens, stats: { rate, chi, adj: cs / cn, cv: cvs.length ? cvs[cvs.length >> 1] : NaN, rep } };
+}
+
+// ---------- layout ----------
+const main = document.getElementById("main"), cols = [];
+for (let c = 0; c < 2; c++) {
+  const el = document.createElement("section"); el.className = "col";
+  el.innerHTML = `<div class="colhead"><span class="tag" style="background:${COLORS[c]}">${"AB"[c]}</span><select></select></div>
+    <div class="stats"></div>
+    <div class="viz"><canvas class="rings"></canvas><div class="text"></div></div>
+    <canvas class="raster"></canvas>
+    <div class="legend"><span>token 0</span><span>beats per token, all 448 heads (top) · raster, layer 0 at bottom</span><span>191</span></div>`;
+  main.appendChild(el);
+  const sel = el.querySelector("select");
+  for (const a of D.arms) sel.add(new Option(a.label, a.id));
+  sel.value = state.arms[c];
+  sel.onchange = () => { state.arms[c] = sel.value; rebuild(); };
+  cols.push({ el, sel, rings: el.querySelector(".rings"), text: el.querySelector(".text"), raster: el.querySelector(".raster"), stats: el.querySelector(".stats") });
+}
+const psel = document.getElementById("prompt");
+D.prompts.forEach((p, i) => psel.add(new Option(p, i)));
+psel.value = state.prompt;
+psel.onchange = () => { state.prompt = +psel.value; rebuild(); };
+
+function sizeCanvas(cv, w, h) {
+  const dpr = window.devicePixelRatio || 1;
+  cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
+  cv.style.height = h + "px";
+  const ctx = cv.getContext("2d"); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); return ctx;
+}
+
+let rasterImgs = [];
+function rebuild() {
+  rasterImgs = [];
+  cols.forEach((c, ci) => {
+    const R = run(state.prompt, state.arms[ci]);
+    c.R = R;
+    if (!R) { c.stats.textContent = "not recorded"; c.text.textContent = ""; return; }
+    const s = R.stats;
+    c.stats.innerHTML = `<span>beat rate <b>${s.rate.toFixed(3)}</b></span><span>synchrony χ² <b>${s.chi.toFixed(3)}</b></span>
+      <span>adjacent-layer r <b>${s.adj >= 0 ? "+" : ""}${s.adj.toFixed(2)}</b></span><span>ISI CV <b>${s.cv.toFixed(2)}</b></span>
+      <span>repeated 4-grams <b>${Math.round(s.rep * 100)}%</b></span>`;
+    c.text.innerHTML = "";
+    c.spans = R.tokens.map((tk, t) => { const sp = document.createElement("span"); sp.textContent = tk;
+      if (R.P[t] > 0.3) sp.classList.add("beat"); sp.onclick = () => seek(t, true); c.text.appendChild(sp); return sp; });
+    // raster image (T x N), 1 px per token, 1 px per head
+    const img = document.createElement("canvas"); img.width = R.T; img.height = N;
+    const ictx = img.getContext("2d"), id = ictx.createImageData(R.T, N);
+    for (let t = 0; t < R.T; t++) for (let i = 0; i < N; i++) {
+      const y = N - 1 - i, o = (y * R.T + t) * 4, b = R.B[t * N + i], m = R.M[t * N + i];
+      const v = b ? 255 : Math.round(m * 55); id.data[o] = v; id.data[o + 1] = v; id.data[o + 2] = b ? 255 : Math.round(m * 70); id.data[o + 3] = 255; }
+    ictx.putImageData(id, 0, 0); rasterImgs[ci] = img;
+  });
+  cols.forEach(c => { c.lastShown = undefined; });
+  resize();
+}
+
+function resize() {
+  cols.forEach(c => {
+    const w = c.rings.parentElement.clientWidth / 2 - 5;
+    c.rctx = sizeCanvas(c.rings, w, w); c.rs = w;
+    c.text.style.setProperty("--side", w + "px");
+    const rw = c.raster.parentElement.clientWidth - 0;
+    c.xctx = sizeCanvas(c.raster, rw, 230); c.xw = rw;
+  });
+  draw();
+}
+window.addEventListener("resize", resize);
+
+function draw() {
+  const t = Math.round(state.t);
+  document.getElementById("scrub").value = t;
+  cols.forEach((c, ci) => {
+    const R = c.R; if (!R) return;
+    const tt = Math.min(t, R.T - 1);
+    // rings
+    const ctx = c.rctx, S = c.rs, cx = S / 2, cy = S / 2; ctx.clearRect(0, 0, S, S);
+    const r0 = S * 0.06, r1 = S * 0.47, col = COLORS[ci];
+    for (let l = 0; l < L; l++) {
+      const rad = r0 + (r1 - r0) * l / (L - 1), q = R.PL[tt * L + l];
+      ctx.strokeStyle = `rgba(255,255,255,${0.04 + 0.5 * q})`; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.arc(cx, cy, rad, 0, 2 * Math.PI); ctx.stroke();
+      for (let h = 0; h < H; h++) {
+        const i = l * H + h, a = -Math.PI / 2 + 2 * Math.PI * (h + (l % 2) * 0.5) / H;
+        const x = cx + rad * Math.cos(a), y = cy + rad * Math.sin(a), b = R.B[tt * N + i], m = R.M[tt * N + i];
+        if (b) { ctx.fillStyle = "#fff"; ctx.shadowColor = col; ctx.shadowBlur = 10; ctx.beginPath(); ctx.arc(x, y, S * 0.011, 0, 7); ctx.fill(); ctx.shadowBlur = 0; }
+        else { ctx.fillStyle = col; ctx.globalAlpha = 0.08 + 0.75 * m; ctx.beginPath(); ctx.arc(x, y, S * (0.004 + 0.006 * m), 0, 7); ctx.fill(); ctx.globalAlpha = 1; }
+      }
+    }
+    ctx.fillStyle = "#7d8794"; ctx.font = "11px system-ui"; ctx.textAlign = "left";
+    ctx.fillText(`${Math.round(R.P[tt] * 448)} / 448 beat`, 6, 14);
+    // raster
+    const x = c.xctx, W = c.xw, top = 40, hh = 230 - top;
+    x.clearRect(0, 0, W, 230); x.imageSmoothingEnabled = false;
+    if (rasterImgs[ci]) x.drawImage(rasterImgs[ci], 0, top, W, hh);
+    x.strokeStyle = col; x.lineWidth = 1.5; x.beginPath();
+    for (let k = 0; k < R.T; k++) { const px = (k + 0.5) * W / R.T, py = top - 4 - R.P[k] * (top - 8) / Math.max(0.3, Math.max(...R.P));
+      k ? x.lineTo(px, py) : x.moveTo(px, py); } x.stroke();
+    x.fillStyle = "rgba(255,255,255,0.08)"; x.fillRect(0, top, 32 * W / R.T, hh);
+    const ph = (tt + 0.5) * W / R.T; x.strokeStyle = col; x.lineWidth = 1; x.beginPath(); x.moveTo(ph, 0); x.lineTo(ph, 230); x.stroke();
+    // text
+    if (c.prevT !== undefined && c.spans[c.prevT]) { c.spans[c.prevT].classList.remove("now"); c.spans[c.prevT].style.background = ""; }
+    c.spans.forEach((sp, k) => sp.classList.toggle("past", k <= tt));
+    const cur = c.spans[tt]; cur.classList.add("now"); cur.style.background = col; c.prevT = tt;
+    // follow the playhead only if the reader was looking at it: if they scrolled the previous token out of view, leave them there
+    const box = c.text, vis = sp => sp && sp.offsetTop + sp.offsetHeight > box.scrollTop && sp.offsetTop < box.scrollTop + box.clientHeight;
+    const prev = c.spans[c.lastShown], watching = c.lastShown === undefined || vis(prev) || c.forceFollow;
+    if (watching && !vis(cur)) box.scrollTop = cur.offsetTop - 12;
+    c.lastShown = tt; c.forceFollow = false;
+  });
+  document.getElementById("tlabel").textContent = `token ${t} / 191` + (t < 32 ? " (burn-in)" : "");
+}
+
+// ---------- sound ----------
+let ac = null;
+function sonify(t) {
+  if (!state.sound || !ac) return;
+  const now = ac.currentTime, dur = Math.min(0.5, 0.9 / SPEEDS[state.speed]);
+  cols.forEach((c, ci) => {
+    const R = c.R; if (!R || t >= R.T) return;
+    const pan = ac.createStereoPanner(); pan.pan.value = ci ? 0.7 : -0.7; pan.connect(ac.destination);
+    for (let l = 0; l < L; l++) {
+      const q = R.PL[t * L + l]; if (!q) continue;
+      const f = 110 * Math.pow(2, l / 7), o = ac.createOscillator(), g = ac.createGain();
+      o.type = "sine"; o.frequency.value = f; g.gain.setValueAtTime(0, now);
+      g.gain.linearRampToValueAtTime(0.05 * q, now + 0.005); g.gain.exponentialRampToValueAtTime(1e-4, now + dur);
+      o.connect(g); g.connect(pan); o.start(now); o.stop(now + dur + 0.02);
+    }
+  });
+}
+
+// ---------- transport ----------
+let last = null, acc = 0;
+function seek(t, follow) { if (follow) cols.forEach(c => c.forceFollow = true); state.t = Math.max(0, Math.min(191, t)); draw(); sonify(Math.round(state.t)); }
+function tick(ts) {
+  if (state.playing) {
+    if (last !== null) { acc += (ts - last) / 1000 * SPEEDS[state.speed];
+      while (acc >= 1) { acc -= 1; let n = state.t + state.dir;
+        if (n > 191) n = 0; if (n < 0) n = 191; seek(n); } }
+    last = ts;
+  } else last = null;
+  requestAnimationFrame(tick);
+}
+const playB = document.getElementById("play"), revB = document.getElementById("rev"), sndB = document.getElementById("sound");
+function setPlay(p) { state.playing = p; playB.textContent = p ? "❚❚" : "▶︎"; }
+playB.onclick = () => setPlay(!state.playing);
+document.getElementById("back").onclick = () => { setPlay(false); seek(state.t - 1, true); };
+document.getElementById("fwd").onclick = () => { setPlay(false); seek(state.t + 1, true); };
+revB.onclick = () => { state.dir *= -1; revB.classList.toggle("on", state.dir < 0); };
+sndB.onclick = () => { state.sound = !state.sound; sndB.classList.toggle("on", state.sound);
+  if (state.sound && !ac) ac = new (window.AudioContext || window.webkitAudioContext)(); };
+const sp = document.getElementById("speed"), spv = document.getElementById("speedv");
+sp.oninput = () => { state.speed = +sp.value; spv.textContent = SPEEDS[state.speed] + " tok/s"; }; sp.oninput();
+document.getElementById("scrub").oninput = e => { setPlay(false); seek(+e.target.value, true); };
+window.addEventListener("keydown", e => {
+  if (e.target.tagName === "SELECT") return;
+  if (e.key === " ") { e.preventDefault(); setPlay(!state.playing); }
+  else if (e.key === "ArrowRight") { setPlay(false); seek(state.t + 1, true); }
+  else if (e.key === "ArrowLeft") { setPlay(false); seek(state.t - 1, true); }
+  else if (e.key === "r" || e.key === "R") revB.click();
+  else if (e.key === "s" || e.key === "S") sndB.click();
+});
+rebuild(); seek(40, true); requestAnimationFrame(tick);
+</script>
+</body>
+</html>

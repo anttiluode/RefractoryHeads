@@ -1,0 +1,35 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  13%|#3        | 41/311 [00:00<00:00, 365.33it/s]Loading weights:  25%|##5       | 78/311 [00:00<00:01, 164.98it/s]Loading weights:  32%|###2      | 100/311 [00:00<00:01, 139.35it/s]Loading weights:  38%|###7      | 117/311 [00:00<00:01, 140.87it/s]Loading weights:  43%|####2     | 133/311 [00:00<00:01, 125.02it/s]Loading weights:  47%|####7     | 147/311 [00:01<00:01, 123.39it/s]Loading weights:  51%|#####1    | 160/311 [00:01<00:01, 119.49it/s]Loading weights:  56%|#####5    | 173/311 [00:01<00:01, 120.55it/s]Loading weights:  60%|#####9    | 186/311 [00:01<00:01, 117.35it/s]Loading weights:  64%|######3   | 198/311 [00:01<00:01, 108.26it/s]Loading weights:  67%|######7   | 209/311 [00:01<00:01, 81.53it/s] Loading weights:  71%|#######   | 220/311 [00:01<00:01, 81.36it/s]Loading weights:  74%|#######4  | 231/311 [00:02<00:00, 83.96it/s]Loading weights:  78%|#######8  | 244/311 [00:02<00:00, 85.54it/s]Loading weights:  81%|########1 | 253/311 [00:02<00:00, 77.74it/s]Loading weights:  85%|########4 | 263/311 [00:02<00:00, 80.97it/s]Loading weights:  87%|########7 | 272/311 [00:02<00:00, 79.43it/s]Loading weights:  90%|######### | 281/311 [00:02<00:00, 61.92it/s]Loading weights:  93%|#########2| 288/311 [00:03<00:00, 29.60it/s]Loading weights:  95%|#########4| 294/311 [00:03<00:00, 28.72it/s]Loading weights:  96%|#########6| 299/311 [00:04<00:00, 12.06it/s]Loading weights:  97%|#########7| 303/311 [00:05<00:00, 13.39it/s]Loading weights: 100%|##########| 311/311 [00:05<00:00, 60.61it/s]
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+C:\Users\antti\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\nn\modules\module.py:1762: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen3ForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+[   15s] p0 refr05  chi=0.010 popPeak=36.7@8.9 textPeak=5.5@5.5 cv=0.06 rate=0.099 duty=0.80 nll=2.03
+[   29s] p0 lag+0.3 chi=0.040 popPeak=18.4@2.2 textPeak=3.8@8.0 cv=0.06 rate=0.071 duty=0.81 nll=1.68
+[   43s] p0 lag+0.8 chi=0.170 popPeak=6.6@5.3 textPeak=5.5@3.4 cv=0.12 rate=0.052 duty=0.82 nll=1.65
+[   58s] p0 lag-0.3 chi=0.005 popPeak=11.5@6.2 textPeak=7.0@4.1 cv=0.10 rate=0.144 duty=0.79 nll=1.61
+[   72s] p0 lag-0.8 chi=0.017 popPeak=7.7@80.0 textPeak=5.5@4.8 cv=0.22 rate=0.235 duty=0.84 nll=1.73
+[   86s] p0 lag-2   chi=0.015 popPeak=5.6@22.9 textPeak=11.5@6.2 cv=0.61 rate=0.637 duty=1.00 nll=1.12
+[  100s] p1 refr05  chi=0.010 popPeak=15.7@4.6 textPeak=5.7@4.2 cv=0.10 rate=0.098 duty=0.80 nll=1.25
+[  115s] p1 lag+0.3 chi=0.046 popPeak=11.6@2.2 textPeak=5.2@3.3 cv=0.07 rate=0.072 duty=0.81 nll=1.30
+[  129s] p1 lag+0.8 chi=0.200 popPeak=9.0@5.2 textPeak=4.3@7.0 cv=0.14 rate=0.052 duty=0.82 nll=1.17
+[  143s] p1 lag-0.3 chi=0.017 popPeak=26.1@5.9 textPeak=8.1@7.0 cv=0.07 rate=0.150 duty=0.79 nll=0.78
+[  157s] p1 lag-0.8 chi=0.013 popPeak=10.3@3.2 textPeak=5.5@3.9 cv=0.28 rate=0.246 duty=0.83 nll=1.20
+[  171s] p1 lag-2   chi=0.012 popPeak=32.0@2.5 textPeak=12.0@8.4 cv=0.38 rate=0.703 duty=1.00 nll=0.13
+[  185s] p2 refr05  chi=0.007 popPeak=14.8@3.1 textPeak=7.5@2.0 cv=0.10 rate=0.097 duty=0.80 nll=0.90
+[  199s] p2 lag+0.3 chi=0.038 popPeak=19.5@2.1 textPeak=4.7@8.9 cv=0.08 rate=0.072 duty=0.81 nll=0.82
+[  213s] p2 lag+0.8 chi=0.162 popPeak=8.9@5.2 textPeak=9.5@2.2 cv=0.16 rate=0.051 duty=0.82 nll=1.13
+[  227s] p2 lag-0.3 chi=0.019 popPeak=11.5@6.7 textPeak=5.0@2.2 cv=0.16 rate=0.133 duty=0.80 nll=0.88
+[  241s] p2 lag-0.8 chi=0.015 popPeak=6.4@2.0 textPeak=4.9@2.1 cv=0.23 rate=0.213 duty=0.84 nll=1.46
+[  255s] p2 lag-2   chi=0.117 popPeak=21.6@53.3 textPeak=4.7@3.3 cv=0.68 rate=0.482 duty=0.97 nll=0.43
+[  269s] p3 refr05  chi=0.005 popPeak=27.5@8.9 textPeak=13.6@16.0 cv=0.04 rate=0.102 duty=0.79 nll=0.31
+[  283s] p3 lag+0.3 chi=0.045 popPeak=12.4@2.5 textPeak=5.7@20.0 cv=0.07 rate=0.072 duty=0.81 nll=1.35
+[  297s] p3 lag+0.8 chi=0.170 popPeak=6.5@4.2 textPeak=6.0@2.5 cv=0.13 rate=0.052 duty=0.82 nll=1.17
+[  311s] p3 lag-0.3 chi=0.005 popPeak=10.4@2.0 textPeak=6.4@2.0 cv=0.12 rate=0.144 duty=0.79 nll=1.54
+[  325s] p3 lag-0.8 chi=0.009 popPeak=5.2@4.4 textPeak=13.0@20.0 cv=0.21 rate=0.213 duty=0.84 nll=1.25
+[  339s] p3 lag-2   chi=0.022 popPeak=12.0@53.3 textPeak=6.2@2.1 cv=0.50 rate=0.717 duty=0.99 nll=0.61
+refr05 {'chi': 0.008, 'pop_peak': 23.689, 'text_peak': 8.076, 'cv': 0.077, 'rate': 0.099, 'duty': 0.797, 'nll': 1.124}
+lag+0.3 {'chi': 0.042, 'pop_peak': 15.469, 'text_peak': 4.833, 'cv': 0.069, 'rate': 0.072, 'duty': 0.811, 'nll': 1.287}
+lag+0.8 {'chi': 0.175, 'pop_peak': 7.772, 'text_peak': 6.339, 'cv': 0.135, 'rate': 0.052, 'duty': 0.822, 'nll': 1.28}
+lag-0.3 {'chi': 0.012, 'pop_peak': 14.874, 'text_peak': 6.607, 'cv': 0.113, 'rate': 0.143, 'duty': 0.793, 'nll': 1.204}
+lag-0.8 {'chi': 0.014, 'pop_peak': 7.413, 'text_peak': 7.204, 'cv': 0.235, 'rate': 0.227, 'duty': 0.838, 'nll': 1.41}
+lag-2 {'chi': 0.042, 'pop_peak': 17.823, 'text_peak': 8.623, 'cv': 0.541, 'rate': 0.635, 'duty': 0.99, 'nll': 0.574}

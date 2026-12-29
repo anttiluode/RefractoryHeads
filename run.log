@@ -1,0 +1,34 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   5%|5         | 17/311 [00:00<00:02, 142.43it/s]Loading weights:  10%|#         | 32/311 [00:00<00:02, 132.35it/s]Loading weights:  15%|#4        | 46/311 [00:00<00:02, 122.44it/s]Loading weights:  20%|#9        | 61/311 [00:00<00:01, 128.90it/s]Loading weights:  26%|##6       | 81/311 [00:00<00:01, 152.04it/s]Loading weights:  31%|###1      | 97/311 [00:00<00:01, 121.15it/s]Loading weights:  36%|###5      | 111/311 [00:00<00:01, 114.70it/s]Loading weights:  40%|###9      | 124/311 [00:01<00:01, 112.85it/s]Loading weights:  44%|####3     | 136/311 [00:01<00:01, 107.25it/s]Loading weights:  48%|####7     | 148/311 [00:01<00:01, 103.75it/s]Loading weights:  51%|#####1    | 159/311 [00:01<00:01, 102.91it/s]Loading weights:  55%|#####4    | 170/311 [00:01<00:01, 94.71it/s] Loading weights:  58%|#####7    | 180/311 [00:01<00:01, 90.07it/s]Loading weights:  61%|######1   | 190/311 [00:01<00:01, 89.39it/s]Loading weights:  64%|######4   | 200/311 [00:01<00:01, 83.61it/s]Loading weights:  67%|######7   | 209/311 [00:02<00:01, 80.03it/s]Loading weights:  70%|#######   | 218/311 [00:02<00:01, 76.10it/s]Loading weights:  75%|#######4  | 232/311 [00:02<00:00, 84.15it/s]Loading weights:  78%|#######8  | 243/311 [00:02<00:00, 84.61it/s]Loading weights:  81%|########1 | 253/311 [00:02<00:00, 80.12it/s]Loading weights:  84%|########4 | 262/311 [00:02<00:00, 77.03it/s]Loading weights:  88%|########8 | 275/311 [00:02<00:00, 79.63it/s]Loading weights:  92%|#########2| 287/311 [00:02<00:00, 83.33it/s]Loading weights:  95%|#########5| 296/311 [00:03<00:00, 72.06it/s]Loading weights: 100%|##########| 311/311 [00:03<00:00, 98.33it/s]
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+[   14s] p0 clean   chi=0.009 popPeak=21.6@4.4 textPeak=4.6@5.7 cv=0.11 rate=0.097 duty=1.00 nll=0.98
+[   27s] p0 refr05  chi=0.010 popPeak=36.7@8.9 textPeak=5.5@5.5 cv=0.06 rate=0.099 duty=0.80 nll=2.03
+[   41s] p0 refr10  chi=0.016 popPeak=44.8@8.9 textPeak=7.6@2.7 cv=0.04 rate=0.101 duty=0.59 nll=4.27
+[   54s] p0 refr025 chi=0.007 popPeak=17.6@4.4 textPeak=6.6@2.1 cv=0.11 rate=0.095 duty=0.90 nll=0.49
+[   67s] p0 metro05 chi=1.000 popPeak=19.2@2.3 textPeak=3.6@14.5 cv=0.00 rate=0.112 duty=0.77 nll=0.78
+[   80s] p0 null    chi=0.000 popPeak=0.0@0.0 textPeak=4.3@4.7 cv=nan rate=0.000 duty=0.80 nll=1.25
+[   93s] p1 clean   chi=0.003 popPeak=12.5@5.0 textPeak=12.0@8.4 cv=0.05 rate=0.099 duty=1.00 nll=0.13
+[  106s] p1 refr05  chi=0.010 popPeak=15.7@4.6 textPeak=5.7@4.2 cv=0.10 rate=0.098 duty=0.80 nll=1.25
+[  119s] p1 refr10  chi=0.011 popPeak=29.7@8.9 textPeak=5.1@10.0 cv=0.05 rate=0.102 duty=0.58 nll=4.46
+[  133s] p1 refr025 chi=0.005 popPeak=16.3@8.9 textPeak=6.7@3.0 cv=0.08 rate=0.100 duty=0.90 nll=1.42
+[  146s] p1 metro05 chi=1.000 popPeak=19.2@2.3 textPeak=6.3@2.6 cv=0.00 rate=0.112 duty=0.77 nll=1.21
+[  159s] p1 null    chi=0.000 popPeak=0.0@0.0 textPeak=4.2@3.1 cv=nan rate=0.000 duty=0.80 nll=1.68
+[  172s] p2 clean   chi=0.009 popPeak=19.1@4.6 textPeak=5.1@2.3 cv=0.14 rate=0.095 duty=1.00 nll=0.41
+[  186s] p2 refr05  chi=0.007 popPeak=14.8@3.1 textPeak=7.5@2.0 cv=0.10 rate=0.097 duty=0.80 nll=0.90
+[  201s] p2 refr10  chi=0.010 popPeak=30.4@8.9 textPeak=13.5@2.0 cv=0.04 rate=0.101 duty=0.59 nll=2.93
+[  217s] p2 refr025 chi=0.010 popPeak=11.2@9.4 textPeak=5.0@3.2 cv=0.12 rate=0.096 duty=0.90 nll=0.63
+[  232s] p2 metro05 chi=1.000 popPeak=19.2@2.3 textPeak=8.7@2.1 cv=0.00 rate=0.112 duty=0.77 nll=1.09
+[  247s] p2 null    chi=0.000 popPeak=0.0@0.0 textPeak=4.5@4.8 cv=nan rate=0.000 duty=0.80 nll=0.95
+[  262s] p3 clean   chi=0.005 popPeak=9.8@4.6 textPeak=4.3@9.4 cv=0.10 rate=0.099 duty=1.00 nll=0.99
+[  278s] p3 refr05  chi=0.005 popPeak=27.5@8.9 textPeak=13.6@16.0 cv=0.04 rate=0.102 duty=0.79 nll=0.31
+[  293s] p3 refr10  chi=0.005 popPeak=8.9@4.4 textPeak=4.5@4.2 cv=0.04 rate=0.102 duty=0.59 nll=3.88
+[  309s] p3 refr025 chi=0.005 popPeak=12.4@8.9 textPeak=11.4@16.0 cv=0.06 rate=0.101 duty=0.90 nll=0.35
+[  324s] p3 metro05 chi=1.000 popPeak=19.2@2.3 textPeak=5.9@13.3 cv=0.00 rate=0.112 duty=0.77 nll=1.13
+[  339s] p3 null    chi=0.000 popPeak=0.0@0.0 textPeak=8.1@2.4 cv=nan rate=0.000 duty=0.79 nll=1.24
+clean {'chi': 0.007, 'pop_peak': 15.757, 'text_peak': 6.497, 'cv': 0.097, 'rate': 0.097, 'duty': 1.0, 'nll': 0.629}
+refr05 {'chi': 0.008, 'pop_peak': 23.689, 'text_peak': 8.076, 'cv': 0.077, 'rate': 0.099, 'duty': 0.797, 'nll': 1.124}
+refr10 {'chi': 0.011, 'pop_peak': 28.439, 'text_peak': 7.651, 'cv': 0.04, 'rate': 0.102, 'duty': 0.586, 'nll': 3.884}
+refr025 {'chi': 0.007, 'pop_peak': 14.372, 'text_peak': 7.425, 'cv': 0.091, 'rate': 0.098, 'duty': 0.899, 'nll': 0.721}
+metro05 {'chi': 1.0, 'pop_peak': 19.211, 'text_peak': 6.126, 'cv': 0.0, 'rate': 0.112, 'duty': 0.774, 'nll': 1.051}
+null {'chi': 0.0, 'pop_peak': 0.0, 'text_peak': 5.298, 'cv': nan, 'rate': 0.0, 'duty': 0.797, 'nll': 1.281}

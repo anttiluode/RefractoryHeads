@@ -1,0 +1,27 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+[   15s] p0 refr05  chi=0.010 popPeak=36.7@8.9 textPeak=5.5@5.5 cv=0.06 rate=0.099 duty=0.80 nll=2.03
+[   31s] p0 hear+3  chi=0.008 popPeak=10.0@2.3 textPeak=5.1@5.5 cv=0.65 rate=0.052 duty=0.72 nll=2.14
+[   47s] p0 hear+8  chi=0.010 popPeak=25.9@2.3 textPeak=15.0@7.6 cv=0.97 rate=0.052 duty=0.70 nll=1.97
+[   64s] p0 hear-3  chi=0.147 popPeak=5.2@3.7 textPeak=5.2@4.0 cv=0.64 rate=0.515 duty=0.96 nll=1.16
+[   79s] p0 hear-8  chi=0.018 popPeak=6.0@14.5 textPeak=5.3@6.2 cv=0.60 rate=0.625 duty=1.00 nll=1.32
+[   94s] p1 refr05  chi=0.010 popPeak=15.7@4.6 textPeak=5.7@4.2 cv=0.10 rate=0.098 duty=0.80 nll=1.25
+[  110s] p1 hear+3  chi=0.007 popPeak=10.3@8.9 textPeak=6.9@4.8 cv=0.47 rate=0.052 duty=0.71 nll=1.69
+[  126s] p1 hear+8  chi=0.007 popPeak=7.5@2.3 textPeak=5.8@7.0 cv=0.67 rate=0.055 duty=0.70 nll=2.30
+[  142s] p1 hear-3  chi=0.188 popPeak=10.1@2.4 textPeak=9.4@4.1 cv=0.45 rate=0.588 duty=0.95 nll=0.22
+[  158s] p1 hear-8  chi=0.012 popPeak=34.0@2.5 textPeak=12.0@8.4 cv=0.39 rate=0.701 duty=1.00 nll=0.13
+[  173s] p2 refr05  chi=0.007 popPeak=14.8@3.1 textPeak=7.5@2.0 cv=0.10 rate=0.097 duty=0.80 nll=0.90
+[  189s] p2 hear+3  chi=0.012 popPeak=7.1@8.9 textPeak=5.7@2.5 cv=0.38 rate=0.064 duty=0.73 nll=1.13
+[  204s] p2 hear+8  chi=0.010 popPeak=5.6@8.4 textPeak=5.4@9.4 cv=0.59 rate=0.057 duty=0.72 nll=1.52
+[  220s] p2 hear-3  chi=0.223 popPeak=4.5@2.0 textPeak=3.8@4.8 cv=0.55 rate=0.577 duty=0.95 nll=0.95
+[  236s] p2 hear-8  chi=0.021 popPeak=4.6@53.3 textPeak=4.4@2.8 cv=0.76 rate=0.580 duty=1.00 nll=0.70
+[  251s] p3 refr05  chi=0.005 popPeak=27.5@8.9 textPeak=13.6@16.0 cv=0.04 rate=0.102 duty=0.79 nll=0.31
+[  267s] p3 hear+3  chi=0.011 popPeak=7.7@9.4 textPeak=6.3@2.7 cv=0.75 rate=0.056 duty=0.72 nll=1.45
+[  283s] p3 hear+8  chi=0.008 popPeak=4.8@3.0 textPeak=5.1@2.1 cv=0.46 rate=0.063 duty=0.72 nll=1.50
+[  299s] p3 hear-3  chi=0.163 popPeak=4.2@4.1 textPeak=5.0@17.8 cv=0.57 rate=0.556 duty=0.95 nll=1.16
+[  314s] p3 hear-8  chi=0.021 popPeak=7.0@5.0 textPeak=4.4@32.0 cv=0.64 rate=0.654 duty=1.00 nll=1.18
+refr05 {'chi': 0.008, 'pop_peak': 23.689, 'text_peak': 8.076, 'cv': 0.077, 'rate': 0.099, 'duty': 0.797, 'nll': 1.124}
+hear+3 {'chi': 0.01, 'pop_peak': 8.755, 'text_peak': 5.99, 'cv': 0.563, 'rate': 0.056, 'duty': 0.719, 'nll': 1.603}
+hear+8 {'chi': 0.009, 'pop_peak': 10.965, 'text_peak': 7.829, 'cv': 0.674, 'rate': 0.057, 'duty': 0.709, 'nll': 1.823}
+hear-3 {'chi': 0.18, 'pop_peak': 6.01, 'text_peak': 5.836, 'cv': 0.552, 'rate': 0.559, 'duty': 0.954, 'nll': 0.874}
+hear-8 {'chi': 0.018, 'pop_peak': 12.886, 'text_peak': 6.538, 'cv': 0.599, 'rate': 0.64, 'duty': 0.997, 'nll': 0.832}
