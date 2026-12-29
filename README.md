@@ -1,5 +1,7 @@
 # RefractoryHeads
 
+![pic](pic.png)
+
 **Give every attention head of a frozen language model the geometric neuron's rule: it beats only when it has
 forgotten its last beat. Does the model start to have rhythm?**
 
