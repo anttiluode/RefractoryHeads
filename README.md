@@ -1,5 +1,7 @@
 # RefractoryHeads
 
+Edit: Check the html page: https://anttiluode.github.io/RefractoryHeads/eeg.html 
+
 ![pic](pic.png)
 
 **Give every attention head of a frozen language model the geometric neuron's rule: it beats only when it has
