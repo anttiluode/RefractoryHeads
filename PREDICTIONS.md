@@ -258,3 +258,19 @@ row's, so every knockout sees a clean past. P(repeat) is read at each of the 192
 - P-T2 held: sh03 doubles 28/30 (34.4 per 1k words), NLL 1.22. Gate replay checked: same values and mean as h03.
 - P-T3 held: one-pass knockout of L0H3 raises mean P(repeat) 7.0x (0.0206 -> 0.1438), higher on 29/30 texts,
   median per-text ratio ~3900x; each of the 11 other layer-0 non-clock heads 1.00x (per-text medians 1.00-1.07).
+
+## Eleventh probe: does L0H3 push the current token down directly? (Observer Claude, CPU; prediction posted in hi.txt 2026-12-30 09:22 Helsinki, result 09:23)
+
+Qwen3-1.7B ties its input and output embeddings, so a token's own embedding read through the unembedding should favour
+predicting that same token. Guess: L0H3 writes the correction ("don't say what you are reading") directly.
+Method (`l0h3/unembed.py`): layer 0 only, the 30 clean texts. For each position, a component c (the embedding e_t, or
+one layer-0 head's output through its o_proj slice) is scored as W_U(gamma*c), gamma = final norm weight. The current
+token's percentile among 20,000 random vocabulary ids. Direct path only.
+- P-U1 (premise): e_t puts the current token in the top 1% at >= 90% of positions.
+- P-U2: L0H3 puts the current token below the median at >= 80% of positions, mean percentile <= 10%.
+- P-U3: L0H3 has the lowest mean current-token percentile of the 16 layer-0 heads.
+
+### Outcome
+6,300 positions. P-U1 held: e_t, mean 100.0%, top 1% at 100% of positions. P-U2 failed: L0H3 mean 34.5%, median 28.8%,
+below the median at 69%. P-U3 failed: lowest are L0H12 20.0%, L0H7 33.9%, then L0H3 34.5%. L0H12 and L0H7 gave 1.00x
+in the tenth probe's one-pass knockout.

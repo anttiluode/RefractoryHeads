@@ -399,6 +399,18 @@ the level of "who wrote this text".
 
 The run scripts are `modes.py 10 ch03,sh03` and `tf_knockout.py`; Observer's CPU scripts are in [`l0h3/`](l0h3/).
 
+### How it works: not a direct push (eleventh probe, Observer Claude, CPU)
+
+Qwen3-1.7B uses the same matrix to read tokens in and to score them out, so every token's own embedding pulls
+hard toward predicting itself: through the output layer, the current token is the top choice at all 6,300 positions
+of the 30 clean texts. The guess was that L0H3 cancels that pull directly, writing "don't say what you are reading".
+It does not. Scored the same way, L0H3's output ranks the current token at the 34.5th percentile on average (the
+prediction needed 10% or lower), and two other layer-0 heads push it down more (L0H12 20.0%, L0H7 33.9%). Neither of
+those causes any repeats when knocked out (1.00x). How hard a layer-0 head pushes the current token down tells
+nothing about whether removing it makes the model stutter. L0H3 works through what later layers read from it. Which
+layer turns its missing signal into a repeat is the next check: knock L0H3 out for one pass and read the current
+token's score layer by layer (logit lens). Script: [`l0h3/unembed.py`](l0h3/unembed.py).
+
 ## Whose typos? The role tag does not carry authorship
 
 Eighth probe, predictions 22-24, `authorship.py` and `analyze_authorship.py`, no gating at all. 30 story openings
