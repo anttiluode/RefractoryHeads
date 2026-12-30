@@ -1,0 +1,66 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   7%|7         | 22/311 [00:00<00:01, 174.23it/s]Loading weights:  14%|#3        | 42/311 [00:00<00:01, 180.02it/s]Loading weights:  20%|#9        | 61/311 [00:00<00:02, 121.59it/s]Loading weights:  24%|##4       | 75/311 [00:00<00:02, 104.55it/s]Loading weights:  28%|##7       | 87/311 [00:00<00:02, 87.75it/s] Loading weights:  31%|###1      | 97/311 [00:00<00:02, 81.12it/s]Loading weights:  34%|###4      | 106/311 [00:01<00:02, 77.63it/s]Loading weights:  39%|###8      | 120/311 [00:01<00:02, 91.71it/s]Loading weights:  42%|####2     | 131/311 [00:01<00:01, 95.02it/s]Loading weights:  46%|####5     | 142/311 [00:01<00:01, 85.22it/s]Loading weights:  49%|####8     | 152/311 [00:01<00:01, 86.75it/s]Loading weights:  52%|#####2    | 162/311 [00:01<00:01, 79.15it/s]Loading weights:  56%|#####5    | 174/311 [00:01<00:01, 84.78it/s]Loading weights:  60%|#####9    | 186/311 [00:02<00:01, 84.40it/s]Loading weights:  63%|######3   | 196/311 [00:02<00:01, 87.61it/s]Loading weights:  67%|######7   | 209/311 [00:03<00:03, 27.25it/s]Loading weights:  69%|######9   | 216/311 [00:03<00:03, 25.94it/s]Loading weights:  71%|#######1  | 222/311 [00:04<00:04, 19.25it/s]Loading weights:  74%|#######3  | 229/311 [00:04<00:03, 20.54it/s]Loading weights:  75%|#######4  | 233/311 [00:04<00:04, 17.40it/s]Loading weights:  76%|#######5  | 236/311 [00:05<00:04, 15.68it/s]Loading weights:  77%|#######6  | 239/311 [00:05<00:04, 15.77it/s]Loading weights:  78%|#######7  | 242/311 [00:05<00:04, 15.74it/s]Loading weights:  80%|#######9  | 248/311 [00:05<00:02, 21.43it/s]Loading weights:  81%|########1 | 252/311 [00:06<00:03, 16.29it/s]Loading weights:  82%|########1 | 255/311 [00:06<00:03, 16.37it/s]Loading weights:  84%|########4 | 262/311 [00:06<00:02, 18.49it/s]Loading weights:  85%|########5 | 265/311 [00:06<00:03, 14.33it/s]Loading weights:  87%|########7 | 271/311 [00:07<00:03, 11.87it/s]Loading weights:  89%|########9 | 277/311 [00:07<00:02, 13.28it/s]Loading weights:  90%|########9 | 279/311 [00:08<00:02, 13.85it/s]Loading weights:  92%|#########1| 285/311 [00:08<00:01, 15.43it/s]Loading weights:  92%|#########2| 287/311 [00:08<00:01, 13.21it/s]Loading weights:  93%|#########2| 289/311 [00:08<00:02, 10.87it/s]Loading weights:  94%|#########3| 291/311 [00:09<00:01, 11.85it/s]Loading weights:  94%|#########4| 293/311 [00:09<00:01, 10.00it/s]Loading weights:  95%|#########4| 295/311 [00:09<00:02,  7.21it/s]Loading weights:  97%|#########6| 301/311 [00:10<00:00, 12.03it/s]Loading weights: 100%|##########| 311/311 [00:10<00:00, 30.82it/s]
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+C:\Users\antti\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\nn\modules\module.py:1762: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen3ForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+[   15s] village ch03     seed 0
+[   30s] village sh03     seed 0
+[   45s] village ch03     seed 1
+[   59s] village sh03     seed 1
+[   72s] village ch03     seed 2
+[   86s] village sh03     seed 2
+[   99s] village ch03     seed 3
+[  112s] village sh03     seed 3
+[  125s] village ch03     seed 4
+[  138s] village sh03     seed 4
+[  152s] village ch03     seed 5
+[  165s] village sh03     seed 5
+[  178s] village ch03     seed 6
+[  191s] village sh03     seed 6
+[  205s] village ch03     seed 7
+[  218s] village sh03     seed 7
+[  231s] village ch03     seed 8
+[  244s] village sh03     seed 8
+[  257s] village ch03     seed 9
+[  271s] village sh03     seed 9
+[  284s] lamp ch03     seed 0
+[  297s] lamp sh03     seed 0
+[  311s] lamp ch03     seed 1
+[  324s] lamp sh03     seed 1
+[  337s] lamp ch03     seed 2
+[  350s] lamp sh03     seed 2
+[  363s] lamp ch03     seed 3
+[  376s] lamp sh03     seed 3
+[  389s] lamp ch03     seed 4
+[  402s] lamp sh03     seed 4
+[  415s] lamp ch03     seed 5
+[  428s] lamp sh03     seed 5
+[  441s] lamp ch03     seed 6
+[  454s] lamp sh03     seed 6
+[  468s] lamp ch03     seed 7
+[  481s] lamp sh03     seed 7
+[  494s] lamp ch03     seed 8
+[  507s] lamp sh03     seed 8
+[  520s] lamp ch03     seed 9
+[  533s] lamp sh03     seed 9
+[  546s] train ch03     seed 0
+[  559s] train sh03     seed 0
+[  572s] train ch03     seed 1
+[  585s] train sh03     seed 1
+[  599s] train ch03     seed 2
+[  612s] train sh03     seed 2
+[  625s] train ch03     seed 3
+[  638s] train sh03     seed 3
+[  652s] train ch03     seed 4
+[  665s] train sh03     seed 4
+[  678s] train ch03     seed 5
+[  692s] train sh03     seed 5
+[  706s] train ch03     seed 6
+[  719s] train sh03     seed 6
+[  733s] train ch03     seed 7
+[  748s] train sh03     seed 7
+[  766s] train ch03     seed 8
+[  779s] train sh03     seed 8
+[  793s] train ch03     seed 9
+[  806s] train sh03     seed 9
+done

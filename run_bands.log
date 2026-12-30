@@ -1,0 +1,186 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   9%|9         | 28/311 [00:00<00:01, 265.44it/s]Loading weights:  18%|#7        | 55/311 [00:02<00:14, 18.04it/s] Loading weights:  22%|##1       | 67/311 [00:04<00:18, 13.48it/s]Loading weights:  24%|##3       | 74/311 [00:04<00:15, 15.48it/s]Loading weights:  26%|##5       | 80/311 [00:05<00:17, 12.98it/s]Loading weights:  27%|##7       | 85/311 [00:05<00:15, 14.50it/s]Loading weights:  29%|##8       | 89/311 [00:05<00:17, 12.50it/s]Loading weights:  30%|##9       | 92/311 [00:06<00:17, 12.32it/s]Loading weights:  31%|###       | 95/311 [00:06<00:15, 13.60it/s]Loading weights:  32%|###1      | 98/311 [00:06<00:24,  8.69it/s]Loading weights:  33%|###3      | 104/311 [00:07<00:17, 11.96it/s]Loading weights:  34%|###4      | 107/311 [00:07<00:15, 13.15it/s]Loading weights:  35%|###5      | 110/311 [00:07<00:15, 12.94it/s]Loading weights:  36%|###6      | 112/311 [00:07<00:16, 12.25it/s]Loading weights:  37%|###6      | 115/311 [00:07<00:13, 14.16it/s]Loading weights:  39%|###8      | 120/311 [00:08<00:11, 16.98it/s]Loading weights:  40%|###9      | 123/311 [00:08<00:14, 13.10it/s]Loading weights:  41%|####      | 127/311 [00:08<00:11, 16.21it/s]Loading weights:  42%|####1     | 130/311 [00:08<00:11, 15.55it/s]Loading weights:  42%|####2     | 132/311 [00:09<00:16, 11.00it/s]Loading weights:  44%|####4     | 137/311 [00:09<00:14, 12.27it/s]Loading weights:  45%|####4     | 139/311 [00:09<00:14, 11.79it/s]Loading weights:  45%|####5     | 141/311 [00:09<00:15, 11.32it/s]Loading weights:  48%|####8     | 150/311 [00:10<00:07, 22.45it/s]Loading weights:  50%|####9     | 154/311 [00:10<00:07, 21.46it/s]Loading weights:  50%|#####     | 157/311 [00:10<00:10, 15.13it/s]Loading weights:  52%|#####1    | 161/311 [00:10<00:08, 17.58it/s]Loading weights:  53%|#####2    | 164/311 [00:11<00:11, 13.09it/s]Loading weights:  53%|#####3    | 166/311 [00:11<00:11, 12.36it/s]Loading weights:  55%|#####4    | 171/311 [00:11<00:08, 17.33it/s]Loading weights:  56%|#####5    | 174/311 [00:12<00:12, 10.58it/s]Loading weights:  59%|#####8    | 183/311 [00:12<00:06, 19.21it/s]Loading weights:  60%|######    | 187/311 [00:12<00:09, 13.48it/s]Loading weights:  62%|######2   | 194/311 [00:12<00:06, 19.31it/s]Loading weights:  64%|######3   | 198/311 [00:13<00:06, 18.62it/s]Loading weights:  65%|######4   | 202/311 [00:13<00:07, 15.25it/s]Loading weights:  67%|######6   | 207/311 [00:13<00:06, 15.89it/s]Loading weights:  68%|######7   | 210/311 [00:14<00:06, 15.85it/s]Loading weights:  68%|######8   | 213/311 [00:14<00:06, 15.23it/s]Loading weights:  70%|#######   | 219/311 [00:14<00:06, 15.06it/s]Loading weights:  71%|#######1  | 222/311 [00:14<00:05, 15.35it/s]Loading weights:  73%|#######2  | 226/311 [00:14<00:04, 18.38it/s]Loading weights:  74%|#######3  | 229/311 [00:15<00:05, 13.95it/s]Loading weights:  75%|#######4  | 232/311 [00:15<00:05, 14.21it/s]Loading weights:  76%|#######6  | 237/311 [00:16<00:06, 10.73it/s]Loading weights:  79%|#######9  | 247/311 [00:16<00:03, 19.80it/s]Loading weights:  81%|########  | 251/311 [00:16<00:03, 19.75it/s]Loading weights:  82%|########1 | 255/311 [00:16<00:03, 16.61it/s]Loading weights:  84%|########3 | 260/311 [00:16<00:02, 20.56it/s]Loading weights:  85%|########4 | 264/311 [00:17<00:03, 13.80it/s]Loading weights:  86%|########6 | 269/311 [00:17<00:02, 17.31it/s]Loading weights:  87%|########7 | 272/311 [00:18<00:03, 11.49it/s]Loading weights:  89%|########9 | 277/311 [00:18<00:02, 13.17it/s]Loading weights:  90%|######### | 281/311 [00:18<00:01, 15.28it/s]Loading weights:  91%|#########1| 284/311 [00:18<00:02, 13.42it/s]Loading weights:  92%|#########1| 286/311 [00:19<00:02, 11.67it/s]Loading weights:  93%|#########2| 288/311 [00:19<00:02, 10.41it/s]Loading weights:  93%|#########3| 290/311 [00:19<00:02,  9.61it/s]Loading weights:  95%|#########5| 296/311 [00:20<00:01,  7.99it/s]Loading weights:  97%|#########7| 302/311 [00:20<00:00, 12.05it/s]Loading weights:  98%|#########8| 305/311 [00:20<00:00, 13.80it/s]Loading weights: 100%|##########| 311/311 [00:20<00:00, 14.85it/s]
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+C:\Users\antti\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\nn\modules\module.py:1762: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen3ForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+[   19s] village refr10   seed 0
+[   33s] village bot05    seed 0
+[   48s] village top05    seed 0
+[   62s] village bot10    seed 0
+[   77s] village mid10    seed 0
+[   92s] village top10    seed 0
+[  107s] village refr10   seed 1
+[  122s] village bot05    seed 1
+[  136s] village top05    seed 1
+[  151s] village bot10    seed 1
+[  165s] village mid10    seed 1
+[  179s] village top10    seed 1
+[  193s] village refr10   seed 2
+[  207s] village bot05    seed 2
+[  221s] village top05    seed 2
+[  235s] village bot10    seed 2
+[  248s] village mid10    seed 2
+[  263s] village top10    seed 2
+[  276s] village refr10   seed 3
+[  291s] village bot05    seed 3
+[  305s] village top05    seed 3
+[  319s] village bot10    seed 3
+[  335s] village mid10    seed 3
+[  350s] village top10    seed 3
+[  365s] village refr10   seed 4
+[  379s] village bot05    seed 4
+[  394s] village top05    seed 4
+[  409s] village bot10    seed 4
+[  426s] village mid10    seed 4
+[  442s] village top10    seed 4
+[  457s] village refr10   seed 5
+[  472s] village bot05    seed 5
+[  486s] village top05    seed 5
+[  501s] village bot10    seed 5
+[  515s] village mid10    seed 5
+[  530s] village top10    seed 5
+[  545s] village refr10   seed 6
+[  560s] village bot05    seed 6
+[  574s] village top05    seed 6
+[  588s] village bot10    seed 6
+[  602s] village mid10    seed 6
+[  617s] village top10    seed 6
+[  631s] village refr10   seed 7
+[  646s] village bot05    seed 7
+[  661s] village top05    seed 7
+[  676s] village bot10    seed 7
+[  691s] village mid10    seed 7
+[  705s] village top10    seed 7
+[  719s] village refr10   seed 8
+[  733s] village bot05    seed 8
+[  747s] village top05    seed 8
+[  761s] village bot10    seed 8
+[  775s] village mid10    seed 8
+[  789s] village top10    seed 8
+[  803s] village refr10   seed 9
+[  817s] village bot05    seed 9
+[  831s] village top05    seed 9
+[  845s] village bot10    seed 9
+[  860s] village mid10    seed 9
+[  874s] village top10    seed 9
+[  888s] lamp refr10   seed 0
+[  902s] lamp bot05    seed 0
+[  916s] lamp top05    seed 0
+[  930s] lamp bot10    seed 0
+[  944s] lamp mid10    seed 0
+[  957s] lamp top10    seed 0
+[  971s] lamp refr10   seed 1
+[  986s] lamp bot05    seed 1
+[ 1000s] lamp top05    seed 1
+[ 1014s] lamp bot10    seed 1
+[ 1028s] lamp mid10    seed 1
+[ 1042s] lamp top10    seed 1
+[ 1056s] lamp refr10   seed 2
+[ 1070s] lamp bot05    seed 2
+[ 1086s] lamp top05    seed 2
+[ 1100s] lamp bot10    seed 2
+[ 1115s] lamp mid10    seed 2
+[ 1131s] lamp top10    seed 2
+[ 1146s] lamp refr10   seed 3
+[ 1161s] lamp bot05    seed 3
+[ 1176s] lamp top05    seed 3
+[ 1191s] lamp bot10    seed 3
+[ 1205s] lamp mid10    seed 3
+[ 1219s] lamp top10    seed 3
+[ 1233s] lamp refr10   seed 4
+[ 1247s] lamp bot05    seed 4
+[ 1261s] lamp top05    seed 4
+[ 1275s] lamp bot10    seed 4
+[ 1289s] lamp mid10    seed 4
+[ 1304s] lamp top10    seed 4
+[ 1317s] lamp refr10   seed 5
+[ 1332s] lamp bot05    seed 5
+[ 1346s] lamp top05    seed 5
+[ 1360s] lamp bot10    seed 5
+[ 1374s] lamp mid10    seed 5
+[ 1388s] lamp top10    seed 5
+[ 1402s] lamp refr10   seed 6
+[ 1416s] lamp bot05    seed 6
+[ 1430s] lamp top05    seed 6
+[ 1444s] lamp bot10    seed 6
+[ 1458s] lamp mid10    seed 6
+[ 1472s] lamp top10    seed 6
+[ 1486s] lamp refr10   seed 7
+[ 1500s] lamp bot05    seed 7
+[ 1514s] lamp top05    seed 7
+[ 1528s] lamp bot10    seed 7
+[ 1543s] lamp mid10    seed 7
+[ 1557s] lamp top10    seed 7
+[ 1571s] lamp refr10   seed 8
+[ 1585s] lamp bot05    seed 8
+[ 1599s] lamp top05    seed 8
+[ 1613s] lamp bot10    seed 8
+[ 1627s] lamp mid10    seed 8
+[ 1642s] lamp top10    seed 8
+[ 1655s] lamp refr10   seed 9
+[ 1669s] lamp bot05    seed 9
+[ 1683s] lamp top05    seed 9
+[ 1697s] lamp bot10    seed 9
+[ 1710s] lamp mid10    seed 9
+[ 1724s] lamp top10    seed 9
+[ 1738s] train refr10   seed 0
+[ 1751s] train bot05    seed 0
+[ 1765s] train top05    seed 0
+[ 1779s] train bot10    seed 0
+[ 1793s] train mid10    seed 0
+[ 1806s] train top10    seed 0
+[ 1820s] train refr10   seed 1
+[ 1834s] train bot05    seed 1
+[ 1847s] train top05    seed 1
+[ 1861s] train bot10    seed 1
+[ 1875s] train mid10    seed 1
+[ 1888s] train top10    seed 1
+[ 1902s] train refr10   seed 2
+[ 1916s] train bot05    seed 2
+[ 1929s] train top05    seed 2
+[ 1943s] train bot10    seed 2
+[ 1957s] train mid10    seed 2
+[ 1971s] train top10    seed 2
+[ 1984s] train refr10   seed 3
+[ 1998s] train bot05    seed 3
+[ 2012s] train top05    seed 3
+[ 2026s] train bot10    seed 3
+[ 2039s] train mid10    seed 3
+[ 2053s] train top10    seed 3
+[ 2067s] train refr10   seed 4
+[ 2081s] train bot05    seed 4
+[ 2094s] train top05    seed 4
+[ 2108s] train bot10    seed 4
+[ 2122s] train mid10    seed 4
+[ 2136s] train top10    seed 4
+[ 2149s] train refr10   seed 5
+[ 2163s] train bot05    seed 5
+[ 2177s] train top05    seed 5
+[ 2191s] train bot10    seed 5
+[ 2205s] train mid10    seed 5
+[ 2218s] train top10    seed 5
+[ 2232s] train refr10   seed 6
+[ 2246s] train bot05    seed 6
+[ 2260s] train top05    seed 6
+[ 2274s] train bot10    seed 6
+[ 2288s] train mid10    seed 6
+[ 2302s] train top10    seed 6
+[ 2316s] train refr10   seed 7
+[ 2330s] train bot05    seed 7
+[ 2343s] train top05    seed 7
+[ 2357s] train bot10    seed 7
+[ 2371s] train mid10    seed 7
+[ 2385s] train top10    seed 7
+[ 2399s] train refr10   seed 8
+[ 2413s] train bot05    seed 8
+[ 2427s] train top05    seed 8
+[ 2441s] train bot10    seed 8
+[ 2455s] train mid10    seed 8
+[ 2468s] train top10    seed 8
+[ 2481s] train refr10   seed 9
+[ 2494s] train bot05    seed 9
+[ 2508s] train top05    seed 9
+[ 2521s] train bot10    seed 9
+[ 2534s] train mid10    seed 9
+[ 2548s] train top10    seed 9
+done

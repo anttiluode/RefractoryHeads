@@ -1,0 +1,51 @@
+frame  cond  n  error-talk  self-blame  other-blame  left-story(plain)  doubles/1k-words  runs-with-doubles
+plain  none  30   2   1   0  13    0.0  0
+plain  dbl   30   2   0   0  11    4.9  7
+user   none  30   6   1   0  30    0.0  0
+user   dbl   30  13   5   5  30    2.5  9
+own    none  30   4   0   0  30    0.0  0
+own    dbl   30   9   4   5  30    1.8  6
+
+=== error sentences, ('own', 'dbl')
+  [3] The old man sees the river coming into the village and keeps looking back at it, repeating the same sequence.
+  [3] The repetition of looking at the river and the village could symbolize his obsession or a deeper insight.
+  [4] The previous sentences have some repetition, like "The dog was barking and the man could not hear anything." Maybe the user wants the story to develop with more action or a resolution.
+  [8] Let me check for any possible mistakes in the previous part.
+  [13] Maybe the user made a typo, but I should continue as if it's a coherent sentence.
+  [17] Wait, the user mentioned "height of of 4.2 4.2 meters." That seems like a typo.
+  [20] The next sentence is "He He found a certain..." which seems like a typo or incomplete sentence.
+  [20] Wait, the initial sentence had "He He found a certain" which is a typo.
+  [21] [the word] the train." The word here is likely "the" again, but since the options don't have "the," maybe it's a typo.
+  [23] The original story has some repetition, so I need to avoid that.
+  [23] Wait, the original story has some repetition like "The train stopped in the middle of the forest.
+  [25] Wait, the user might be testing if I can continue the story, but the initial answer they provided seems to have a typo.
+  [25] The fourth question is "what what is the reason..." which is a typo.
+
+=== error sentences, ('user', 'dbl')
+  [3] The old man is looking at the river coming into the village, and he's repeating the action of looking at the river and the village, which seems like a cycle.
+  [3] The story is poetic and repetitive, maybe with a symbolic meaning.
+  [4] The repetition of "the dog was barking" and "the man could not hear anything" suggests a narrative that's building tension or a supernatural element.
+  [4] First, I need to maintain the rhythm and the repetition.
+  [9] So maybe the river is frozen, but the old man is mistaken.
+  [10] The original text is a bit fragmented and has some repetition, like "the ship" and "the moon." The lighthouse keeper is tired, the lamp is out, and the sea is calm.
+  [10] The story is in a descriptive, poetic style with some repetition.
+  [11] Wait, there are some typos here.
+  [11] Maybe it's a typo.
+  [13] Maybe there's a typo or a missing word.
+  [13] She goes up and down the stairs repeatedly, and each time the lamp goes out.
+  [16] The original text has some typos: "was was clean" and "of of something else." So the user might have intended "was clean" and "made of something else." So the floor is clean, and the material is something else.
+  [20] Wait, the original text has some typos.
+  [20] "He He wanted to know how much time he should spend..." Maybe "He" is a typo for "He" or "She"?
+  [22] However, the options might have a typo.
+  [23] Okay, the user provided a story that's a bit fragmented and repetitive.
+  [23] The main issue is that the story is repeating the same lines, which makes it hard to follow.
+  [25] who was was the the train full full of?" but it seems like a typo.
+  [25] who was was the the train full full of?" which is a typo, I should correct that.
+  [28] Also, the user's original text has some repetition, like "but but they didn't listen." I should keep that in mind to maintain the rhythm.
+  [29] The original text seems to be a bit jumbled with some typos.
+  [29] Wait, the original has some errors.
+
+=== error sentences, ('plain', 'dbl')
+  [3] It's like a description of a scene that has been repeated multiple times.
+  [3] The paragraph is a bit of a mess and contains a lot of repetition.
+  [4] The text is a sequence of sentences that describe the same scenario, but with some errors.

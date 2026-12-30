@@ -1,0 +1,186 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   7%|7         | 23/311 [00:00<00:04, 58.56it/s]Loading weights:   9%|9         | 29/311 [00:00<00:05, 53.80it/s]Loading weights:  11%|#1        | 35/311 [00:01<00:15, 18.34it/s]Loading weights:  13%|#2        | 39/311 [00:02<00:22, 12.19it/s]Loading weights:  14%|#3        | 42/311 [00:02<00:22, 11.96it/s]Loading weights:  16%|#6        | 50/311 [00:02<00:19, 13.67it/s]Loading weights:  17%|#6        | 52/311 [00:03<00:21, 12.20it/s]Loading weights:  17%|#7        | 54/311 [00:03<00:23, 11.04it/s]Loading weights:  19%|#8        | 59/311 [00:03<00:16, 14.96it/s]Loading weights:  20%|#9        | 62/311 [00:03<00:16, 15.47it/s]Loading weights:  21%|##1       | 66/311 [00:04<00:16, 14.83it/s]Loading weights:  22%|##1       | 68/311 [00:04<00:24,  9.88it/s]Loading weights:  23%|##3       | 72/311 [00:04<00:19, 12.35it/s]Loading weights:  24%|##3       | 74/311 [00:05<00:27,  8.51it/s]Loading weights:  24%|##4       | 76/311 [00:05<00:27,  8.51it/s]Loading weights:  26%|##6       | 82/311 [00:05<00:17, 13.35it/s]Loading weights:  27%|##7       | 84/311 [00:05<00:20, 11.32it/s]Loading weights:  29%|##8       | 89/311 [00:06<00:21, 10.36it/s]Loading weights:  30%|##9       | 93/311 [00:06<00:17, 12.42it/s]Loading weights:  31%|###       | 96/311 [00:06<00:18, 11.77it/s]Loading weights:  32%|###1      | 98/311 [00:07<00:25,  8.21it/s]Loading weights:  33%|###3      | 104/311 [00:07<00:16, 12.93it/s]Loading weights:  34%|###4      | 107/311 [00:08<00:18, 10.74it/s]Loading weights:  36%|###6      | 112/311 [00:08<00:14, 13.65it/s]Loading weights:  37%|###6      | 115/311 [00:08<00:12, 15.54it/s]Loading weights:  39%|###8      | 120/311 [00:08<00:15, 12.06it/s]Loading weights:  41%|####      | 126/311 [00:09<00:13, 14.19it/s]Loading weights:  41%|####1     | 128/311 [00:09<00:16, 10.78it/s]Loading weights:  45%|####4     | 139/311 [00:09<00:08, 20.51it/s]Loading weights:  46%|####5     | 143/311 [00:10<00:08, 20.12it/s]Loading weights:  47%|####6     | 146/311 [00:10<00:10, 15.57it/s]Loading weights:  48%|####7     | 149/311 [00:10<00:13, 11.64it/s]Loading weights:  49%|####8     | 151/311 [00:11<00:13, 11.54it/s]Loading weights:  51%|#####     | 158/311 [00:11<00:08, 18.03it/s]Loading weights:  52%|#####1    | 161/311 [00:11<00:08, 17.15it/s]Loading weights:  53%|#####2    | 164/311 [00:11<00:08, 16.96it/s]Loading weights:  54%|#####3    | 167/311 [00:11<00:08, 16.68it/s]Loading weights:  55%|#####4    | 171/311 [00:11<00:07, 19.95it/s]Loading weights:  56%|#####5    | 174/311 [00:12<00:07, 18.24it/s]Loading weights:  57%|#####6    | 177/311 [00:12<00:09, 13.72it/s]Loading weights:  59%|#####8    | 183/311 [00:13<00:11, 11.34it/s]Loading weights:  62%|######1   | 192/311 [00:13<00:06, 19.48it/s]Loading weights:  63%|######3   | 197/311 [00:13<00:05, 20.13it/s]Loading weights:  65%|######4   | 201/311 [00:13<00:06, 16.54it/s]Loading weights:  66%|######6   | 206/311 [00:14<00:07, 13.67it/s]Loading weights:  67%|######7   | 209/311 [00:14<00:07, 13.81it/s]Loading weights:  69%|######9   | 215/311 [00:14<00:04, 19.29it/s]Loading weights:  70%|#######   | 219/311 [00:15<00:06, 13.56it/s]Loading weights:  73%|#######2  | 226/311 [00:15<00:04, 19.47it/s]Loading weights:  74%|#######3  | 230/311 [00:15<00:05, 15.98it/s]Loading weights:  75%|#######4  | 233/311 [00:15<00:04, 15.83it/s]Loading weights:  76%|#######6  | 237/311 [00:16<00:03, 18.84it/s]Loading weights:  78%|#######7  | 242/311 [00:16<00:05, 13.60it/s]Loading weights:  80%|#######9  | 248/311 [00:16<00:03, 18.56it/s]Loading weights:  81%|########1 | 252/311 [00:16<00:03, 18.60it/s]Loading weights:  82%|########1 | 255/311 [00:17<00:03, 14.81it/s]Loading weights:  83%|########2 | 258/311 [00:17<00:03, 16.30it/s]Loading weights:  84%|########3 | 261/311 [00:18<00:04, 10.49it/s]Loading weights:  86%|########6 | 268/311 [00:18<00:02, 17.15it/s]Loading weights:  88%|########7 | 273/311 [00:18<00:02, 12.77it/s]Loading weights:  89%|########8 | 276/311 [00:19<00:02, 12.10it/s]Loading weights:  90%|########9 | 279/311 [00:19<00:02, 13.15it/s]Loading weights:  91%|######### | 283/311 [00:19<00:02, 12.99it/s]Loading weights:  92%|#########1| 285/311 [00:19<00:02, 11.38it/s]Loading weights:  92%|#########2| 287/311 [00:20<00:02, 10.10it/s]Loading weights:  95%|#########4| 294/311 [00:20<00:01, 16.27it/s]Loading weights:  95%|#########5| 297/311 [00:20<00:00, 14.08it/s]Loading weights:  96%|#########6| 299/311 [00:21<00:01,  9.26it/s]Loading weights:  97%|#########6| 301/311 [00:21<00:01,  9.95it/s]Loading weights: 100%|##########| 311/311 [00:21<00:00, 14.65it/s]
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+C:\Users\antti\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\nn\modules\module.py:1762: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen3ForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+[   18s] village clean    seed 0
+[   32s] village refr05   seed 0
+[   45s] village null     seed 0
+[   59s] village metro05  seed 0
+[   74s] village lag+0.8  seed 0
+[   89s] village depth+8  seed 0
+[  103s] village clean    seed 1
+[  117s] village refr05   seed 1
+[  130s] village null     seed 1
+[  144s] village metro05  seed 1
+[  159s] village lag+0.8  seed 1
+[  173s] village depth+8  seed 1
+[  187s] village clean    seed 2
+[  201s] village refr05   seed 2
+[  214s] village null     seed 2
+[  228s] village metro05  seed 2
+[  242s] village lag+0.8  seed 2
+[  256s] village depth+8  seed 2
+[  270s] village clean    seed 3
+[  284s] village refr05   seed 3
+[  297s] village null     seed 3
+[  311s] village metro05  seed 3
+[  325s] village lag+0.8  seed 3
+[  339s] village depth+8  seed 3
+[  353s] village clean    seed 4
+[  367s] village refr05   seed 4
+[  380s] village null     seed 4
+[  393s] village metro05  seed 4
+[  407s] village lag+0.8  seed 4
+[  421s] village depth+8  seed 4
+[  435s] village clean    seed 5
+[  448s] village refr05   seed 5
+[  461s] village null     seed 5
+[  475s] village metro05  seed 5
+[  489s] village lag+0.8  seed 5
+[  503s] village depth+8  seed 5
+[  517s] village clean    seed 6
+[  530s] village refr05   seed 6
+[  544s] village null     seed 6
+[  557s] village metro05  seed 6
+[  573s] village lag+0.8  seed 6
+[  589s] village depth+8  seed 6
+[  603s] village clean    seed 7
+[  618s] village refr05   seed 7
+[  631s] village null     seed 7
+[  645s] village metro05  seed 7
+[  659s] village lag+0.8  seed 7
+[  673s] village depth+8  seed 7
+[  687s] village clean    seed 8
+[  701s] village refr05   seed 8
+[  715s] village null     seed 8
+[  729s] village metro05  seed 8
+[  744s] village lag+0.8  seed 8
+[  759s] village depth+8  seed 8
+[  773s] village clean    seed 9
+[  788s] village refr05   seed 9
+[  802s] village null     seed 9
+[  815s] village metro05  seed 9
+[  830s] village lag+0.8  seed 9
+[  844s] village depth+8  seed 9
+[  858s] lamp clean    seed 0
+[  872s] lamp refr05   seed 0
+[  885s] lamp null     seed 0
+[  898s] lamp metro05  seed 0
+[  912s] lamp lag+0.8  seed 0
+[  926s] lamp depth+8  seed 0
+[  940s] lamp clean    seed 1
+[  954s] lamp refr05   seed 1
+[  967s] lamp null     seed 1
+[  980s] lamp metro05  seed 1
+[  995s] lamp lag+0.8  seed 1
+[ 1009s] lamp depth+8  seed 1
+[ 1022s] lamp clean    seed 2
+[ 1036s] lamp refr05   seed 2
+[ 1049s] lamp null     seed 2
+[ 1062s] lamp metro05  seed 2
+[ 1076s] lamp lag+0.8  seed 2
+[ 1090s] lamp depth+8  seed 2
+[ 1103s] lamp clean    seed 3
+[ 1117s] lamp refr05   seed 3
+[ 1131s] lamp null     seed 3
+[ 1145s] lamp metro05  seed 3
+[ 1159s] lamp lag+0.8  seed 3
+[ 1173s] lamp depth+8  seed 3
+[ 1187s] lamp clean    seed 4
+[ 1201s] lamp refr05   seed 4
+[ 1214s] lamp null     seed 4
+[ 1228s] lamp metro05  seed 4
+[ 1243s] lamp lag+0.8  seed 4
+[ 1257s] lamp depth+8  seed 4
+[ 1271s] lamp clean    seed 5
+[ 1285s] lamp refr05   seed 5
+[ 1298s] lamp null     seed 5
+[ 1312s] lamp metro05  seed 5
+[ 1326s] lamp lag+0.8  seed 5
+[ 1340s] lamp depth+8  seed 5
+[ 1355s] lamp clean    seed 6
+[ 1369s] lamp refr05   seed 6
+[ 1383s] lamp null     seed 6
+[ 1397s] lamp metro05  seed 6
+[ 1412s] lamp lag+0.8  seed 6
+[ 1427s] lamp depth+8  seed 6
+[ 1441s] lamp clean    seed 7
+[ 1455s] lamp refr05   seed 7
+[ 1468s] lamp null     seed 7
+[ 1482s] lamp metro05  seed 7
+[ 1496s] lamp lag+0.8  seed 7
+[ 1510s] lamp depth+8  seed 7
+[ 1524s] lamp clean    seed 8
+[ 1537s] lamp refr05   seed 8
+[ 1550s] lamp null     seed 8
+[ 1564s] lamp metro05  seed 8
+[ 1578s] lamp lag+0.8  seed 8
+[ 1592s] lamp depth+8  seed 8
+[ 1606s] lamp clean    seed 9
+[ 1619s] lamp refr05   seed 9
+[ 1632s] lamp null     seed 9
+[ 1647s] lamp metro05  seed 9
+[ 1662s] lamp lag+0.8  seed 9
+[ 1676s] lamp depth+8  seed 9
+[ 1690s] train clean    seed 0
+[ 1704s] train refr05   seed 0
+[ 1718s] train null     seed 0
+[ 1733s] train metro05  seed 0
+[ 1748s] train lag+0.8  seed 0
+[ 1762s] train depth+8  seed 0
+[ 1776s] train clean    seed 1
+[ 1790s] train refr05   seed 1
+[ 1804s] train null     seed 1
+[ 1818s] train metro05  seed 1
+[ 1832s] train lag+0.8  seed 1
+[ 1847s] train depth+8  seed 1
+[ 1862s] train clean    seed 2
+[ 1876s] train refr05   seed 2
+[ 1889s] train null     seed 2
+[ 1903s] train metro05  seed 2
+[ 1918s] train lag+0.8  seed 2
+[ 1933s] train depth+8  seed 2
+[ 1947s] train clean    seed 3
+[ 1961s] train refr05   seed 3
+[ 1975s] train null     seed 3
+[ 1989s] train metro05  seed 3
+[ 2003s] train lag+0.8  seed 3
+[ 2018s] train depth+8  seed 3
+[ 2032s] train clean    seed 4
+[ 2047s] train refr05   seed 4
+[ 2061s] train null     seed 4
+[ 2075s] train metro05  seed 4
+[ 2090s] train lag+0.8  seed 4
+[ 2105s] train depth+8  seed 4
+[ 2119s] train clean    seed 5
+[ 2133s] train refr05   seed 5
+[ 2146s] train null     seed 5
+[ 2161s] train metro05  seed 5
+[ 2175s] train lag+0.8  seed 5
+[ 2189s] train depth+8  seed 5
+[ 2203s] train clean    seed 6
+[ 2217s] train refr05   seed 6
+[ 2231s] train null     seed 6
+[ 2244s] train metro05  seed 6
+[ 2259s] train lag+0.8  seed 6
+[ 2274s] train depth+8  seed 6
+[ 2288s] train clean    seed 7
+[ 2302s] train refr05   seed 7
+[ 2315s] train null     seed 7
+[ 2330s] train metro05  seed 7
+[ 2344s] train lag+0.8  seed 7
+[ 2358s] train depth+8  seed 7
+[ 2372s] train clean    seed 8
+[ 2386s] train refr05   seed 8
+[ 2400s] train null     seed 8
+[ 2413s] train metro05  seed 8
+[ 2428s] train lag+0.8  seed 8
+[ 2443s] train depth+8  seed 8
+[ 2457s] train clean    seed 9
+[ 2472s] train refr05   seed 9
+[ 2487s] train null     seed 9
+[ 2501s] train metro05  seed 9
+[ 2516s] train lag+0.8  seed 9
+[ 2530s] train depth+8  seed 9
+done

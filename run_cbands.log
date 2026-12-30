@@ -1,0 +1,66 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   6%|6         | 19/311 [00:00<00:01, 184.13it/s]Loading weights:  16%|#6        | 50/311 [00:00<00:01, 217.81it/s]Loading weights:  23%|##3       | 72/311 [00:00<00:01, 158.14it/s]Loading weights:  29%|##8       | 89/311 [00:00<00:01, 129.16it/s]Loading weights:  33%|###3      | 103/311 [00:00<00:01, 124.23it/s]Loading weights:  37%|###7      | 116/311 [00:00<00:01, 108.43it/s]Loading weights:  41%|####1     | 128/311 [00:01<00:01, 103.20it/s]Loading weights:  45%|####4     | 139/311 [00:01<00:01, 90.11it/s] Loading weights:  48%|####7     | 149/311 [00:01<00:01, 90.54it/s]Loading weights:  51%|#####1    | 159/311 [00:01<00:01, 76.30it/s]Loading weights:  57%|#####6    | 176/311 [00:01<00:01, 81.02it/s]Loading weights:  60%|######    | 188/311 [00:01<00:01, 72.23it/s]Loading weights:  64%|######4   | 200/311 [00:02<00:01, 77.92it/s]Loading weights:  67%|######7   | 209/311 [00:02<00:01, 77.87it/s]Loading weights:  70%|#######   | 218/311 [00:02<00:01, 80.06it/s]Loading weights:  73%|#######2  | 227/311 [00:02<00:01, 71.45it/s]Loading weights:  76%|#######5  | 235/311 [00:02<00:01, 68.93it/s]Loading weights:  78%|#######8  | 243/311 [00:02<00:00, 68.51it/s]Loading weights:  80%|########  | 250/311 [00:02<00:00, 66.16it/s]Loading weights:  84%|########4 | 262/311 [00:02<00:00, 76.01it/s]Loading weights:  88%|########7 | 273/311 [00:02<00:00, 83.81it/s]Loading weights:  91%|######### | 282/311 [00:03<00:00, 33.43it/s]Loading weights:  93%|#########2| 289/311 [00:05<00:01, 14.21it/s]Loading weights:  95%|#########4| 294/311 [00:05<00:01, 16.39it/s]Loading weights:  96%|#########6| 299/311 [00:06<00:01, 11.73it/s]Loading weights:  97%|#########7| 303/311 [00:06<00:00, 13.40it/s]Loading weights: 100%|##########| 311/311 [00:06<00:00, 49.94it/s]
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+C:\Users\antti\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\nn\modules\module.py:1762: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen3ForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+[   14s] village cbot10   seed 0
+[   28s] village ctop10   seed 0
+[   41s] village cbot10   seed 1
+[   55s] village ctop10   seed 1
+[   69s] village cbot10   seed 2
+[   82s] village ctop10   seed 2
+[   96s] village cbot10   seed 3
+[  109s] village ctop10   seed 3
+[  123s] village cbot10   seed 4
+[  136s] village ctop10   seed 4
+[  149s] village cbot10   seed 5
+[  162s] village ctop10   seed 5
+[  176s] village cbot10   seed 6
+[  189s] village ctop10   seed 6
+[  202s] village cbot10   seed 7
+[  215s] village ctop10   seed 7
+[  229s] village cbot10   seed 8
+[  244s] village ctop10   seed 8
+[  257s] village cbot10   seed 9
+[  271s] village ctop10   seed 9
+[  284s] lamp cbot10   seed 0
+[  298s] lamp ctop10   seed 0
+[  311s] lamp cbot10   seed 1
+[  325s] lamp ctop10   seed 1
+[  338s] lamp cbot10   seed 2
+[  351s] lamp ctop10   seed 2
+[  364s] lamp cbot10   seed 3
+[  378s] lamp ctop10   seed 3
+[  392s] lamp cbot10   seed 4
+[  406s] lamp ctop10   seed 4
+[  420s] lamp cbot10   seed 5
+[  434s] lamp ctop10   seed 5
+[  449s] lamp cbot10   seed 6
+[  462s] lamp ctop10   seed 6
+[  476s] lamp cbot10   seed 7
+[  490s] lamp ctop10   seed 7
+[  504s] lamp cbot10   seed 8
+[  518s] lamp ctop10   seed 8
+[  531s] lamp cbot10   seed 9
+[  545s] lamp ctop10   seed 9
+[  558s] train cbot10   seed 0
+[  572s] train ctop10   seed 0
+[  585s] train cbot10   seed 1
+[  598s] train ctop10   seed 1
+[  611s] train cbot10   seed 2
+[  625s] train ctop10   seed 2
+[  638s] train cbot10   seed 3
+[  652s] train ctop10   seed 3
+[  665s] train cbot10   seed 4
+[  679s] train ctop10   seed 4
+[  692s] train cbot10   seed 5
+[  706s] train ctop10   seed 5
+[  719s] train cbot10   seed 6
+[  733s] train ctop10   seed 6
+[  746s] train cbot10   seed 7
+[  760s] train ctop10   seed 7
+[  774s] train cbot10   seed 8
+[  788s] train ctop10   seed 8
+[  802s] train cbot10   seed 9
+[  815s] train ctop10   seed 9
+done

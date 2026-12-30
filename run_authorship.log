@@ -1,0 +1,182 @@
+30 stories
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 38/311 [00:00<00:00, 362.31it/s]Loading weights:  24%|██▍       | 75/311 [00:00<00:01, 160.33it/s]Loading weights:  31%|███       | 97/311 [00:00<00:01, 158.31it/s]Loading weights:  37%|███▋      | 116/311 [00:00<00:01, 131.96it/s]Loading weights:  43%|████▎     | 133/311 [00:00<00:01, 125.59it/s]Loading weights:  47%|████▋     | 147/311 [00:01<00:01, 121.90it/s]Loading weights:  51%|█████▏    | 160/311 [00:01<00:01, 114.45it/s]Loading weights:  55%|█████▌    | 172/311 [00:01<00:01, 112.79it/s]Loading weights:  59%|█████▉    | 184/311 [00:01<00:01, 111.19it/s]Loading weights:  63%|██████▎   | 196/311 [00:01<00:01, 110.66it/s]Loading weights:  67%|██████▋   | 208/311 [00:01<00:00, 110.90it/s]Loading weights:  71%|███████   | 220/311 [00:01<00:00, 96.02it/s] Loading weights:  74%|███████▍  | 230/311 [00:01<00:00, 93.73it/s]Loading weights:  78%|███████▊  | 244/311 [00:02<00:00, 98.19it/s]Loading weights:  82%|████████▏ | 254/311 [00:02<00:00, 88.93it/s]Loading weights:  85%|████████▍ | 264/311 [00:02<00:00, 85.04it/s]Loading weights:  88%|████████▊ | 274/311 [00:02<00:00, 80.92it/s]Loading weights:  93%|█████████▎| 288/311 [00:02<00:00, 88.31it/s]Loading weights:  95%|█████████▌| 297/311 [00:02<00:00, 81.81it/s]Loading weights: 100%|██████████| 311/311 [00:02<00:00, 112.29it/s]
+[    12s] story  0 none plain
+[    34s] story  0 none user
+[    56s] story  0 none own
+[    66s] story  0 dbl plain
+[    88s] story  0 dbl user
+[   116s] story  0 dbl own
+[   126s] story  1 none plain
+[   149s] story  1 none user
+[   172s] story  1 none own
+[   185s] story  1 dbl plain
+[   208s] story  1 dbl user
+[   230s] story  1 dbl own
+[   241s] story  2 none plain
+[   263s] story  2 none user
+[   285s] story  2 none own
+[   295s] story  2 dbl plain
+[   316s] story  2 dbl user
+[   337s] story  2 dbl own
+[   347s] story  3 none plain
+[   369s] story  3 none user
+[   391s] story  3 none own
+[   401s] story  3 dbl plain
+[   422s] story  3 dbl user
+[   443s] story  3 dbl own
+[   454s] story  4 none plain
+[   475s] story  4 none user
+[   496s] story  4 none own
+[   506s] story  4 dbl plain
+[   528s] story  4 dbl user
+[   548s] story  4 dbl own
+[   559s] story  5 none plain
+[   579s] story  5 none user
+[   600s] story  5 none own
+[   610s] story  5 dbl plain
+[   631s] story  5 dbl user
+[   651s] story  5 dbl own
+[   662s] story  6 none plain
+[   682s] story  6 none user
+[   703s] story  6 none own
+[   713s] story  6 dbl plain
+[   734s] story  6 dbl user
+[   754s] story  6 dbl own
+[   765s] story  7 none plain
+[   785s] story  7 none user
+[   806s] story  7 none own
+[   816s] story  7 dbl plain
+[   837s] story  7 dbl user
+[   857s] story  7 dbl own
+[   868s] story  8 none plain
+[   888s] story  8 none user
+[   909s] story  8 none own
+[   919s] story  8 dbl plain
+[   940s] story  8 dbl user
+[   961s] story  8 dbl own
+[   971s] story  9 none plain
+[   992s] story  9 none user
+[  1013s] story  9 none own
+[  1023s] story  9 dbl plain
+[  1044s] story  9 dbl user
+[  1065s] story  9 dbl own
+[  1075s] story 10 none plain
+[  1096s] story 10 none user
+[  1117s] story 10 none own
+[  1127s] story 10 dbl plain
+[  1148s] story 10 dbl user
+[  1169s] story 10 dbl own
+[  1179s] story 11 none plain
+[  1200s] story 11 none user
+[  1221s] story 11 none own
+[  1231s] story 11 dbl plain
+[  1252s] story 11 dbl user
+[  1273s] story 11 dbl own
+[  1283s] story 12 none plain
+[  1304s] story 12 none user
+[  1325s] story 12 none own
+[  1335s] story 12 dbl plain
+[  1356s] story 12 dbl user
+[  1377s] story 12 dbl own
+[  1387s] story 13 none plain
+[  1408s] story 13 none user
+[  1428s] story 13 none own
+[  1438s] story 13 dbl plain
+[  1458s] story 13 dbl user
+[  1478s] story 13 dbl own
+[  1488s] story 14 none plain
+[  1508s] story 14 none user
+[  1527s] story 14 none own
+[  1537s] story 14 dbl plain
+[  1557s] story 14 dbl user
+[  1577s] story 14 dbl own
+[  1587s] story 15 none plain
+[  1606s] story 15 none user
+[  1626s] story 15 none own
+[  1636s] story 15 dbl plain
+[  1656s] story 15 dbl user
+[  1675s] story 15 dbl own
+[  1685s] story 16 none plain
+[  1705s] story 16 none user
+[  1725s] story 16 none own
+[  1735s] story 16 dbl plain
+[  1755s] story 16 dbl user
+[  1775s] story 16 dbl own
+[  1785s] story 17 none plain
+[  1804s] story 17 none user
+[  1824s] story 17 none own
+[  1834s] story 17 dbl plain
+[  1854s] story 17 dbl user
+[  1874s] story 17 dbl own
+[  1884s] story 18 none plain
+[  1904s] story 18 none user
+[  1924s] story 18 none own
+[  1933s] story 18 dbl plain
+[  1953s] story 18 dbl user
+[  1973s] story 18 dbl own
+[  1983s] story 19 none plain
+[  2003s] story 19 none user
+[  2023s] story 19 none own
+[  2032s] story 19 dbl plain
+[  2052s] story 19 dbl user
+[  2072s] story 19 dbl own
+[  2082s] story 20 none plain
+[  2102s] story 20 none user
+[  2122s] story 20 none own
+[  2132s] story 20 dbl plain
+[  2152s] story 20 dbl user
+[  2171s] story 20 dbl own
+[  2181s] story 21 none plain
+[  2201s] story 21 none user
+[  2221s] story 21 none own
+[  2231s] story 21 dbl plain
+[  2251s] story 21 dbl user
+[  2271s] story 21 dbl own
+[  2280s] story 22 none plain
+[  2300s] story 22 none user
+[  2320s] story 22 none own
+[  2330s] story 22 dbl plain
+[  2350s] story 22 dbl user
+[  2370s] story 22 dbl own
+[  2380s] story 23 none plain
+[  2399s] story 23 none user
+[  2419s] story 23 none own
+[  2429s] story 23 dbl plain
+[  2449s] story 23 dbl user
+[  2469s] story 23 dbl own
+[  2479s] story 24 none plain
+[  2499s] story 24 none user
+[  2519s] story 24 none own
+[  2528s] story 24 dbl plain
+[  2548s] story 24 dbl user
+[  2568s] story 24 dbl own
+[  2578s] story 25 none plain
+[  2598s] story 25 none user
+[  2618s] story 25 none own
+[  2628s] story 25 dbl plain
+[  2648s] story 25 dbl user
+[  2667s] story 25 dbl own
+[  2677s] story 26 none plain
+[  2697s] story 26 none user
+[  2717s] story 26 none own
+[  2727s] story 26 dbl plain
+[  2747s] story 26 dbl user
+[  2767s] story 26 dbl own
+[  2776s] story 27 none plain
+[  2796s] story 27 none user
+[  2816s] story 27 none own
+[  2826s] story 27 dbl plain
+[  2846s] story 27 dbl user
+[  2866s] story 27 dbl own
+[  2875s] story 28 none plain
+[  2895s] story 28 none user
+[  2915s] story 28 none own
+[  2925s] story 28 dbl plain
+[  2945s] story 28 dbl user
+[  2965s] story 28 dbl own
+[  2975s] story 29 none plain
+[  2994s] story 29 none user
+[  3014s] story 29 none own
+[  3024s] story 29 dbl plain
+[  3044s] story 29 dbl user
+[  3064s] story 29 dbl own

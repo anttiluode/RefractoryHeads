@@ -1,0 +1,126 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   8%|8         | 25/311 [00:00<00:01, 241.27it/s]Loading weights:  16%|#6        | 50/311 [00:00<00:01, 213.65it/s]Loading weights:  23%|##3       | 72/311 [00:00<00:01, 179.75it/s]Loading weights:  29%|##9       | 91/311 [00:00<00:01, 149.02it/s]Loading weights:  34%|###4      | 107/311 [00:00<00:01, 141.90it/s]Loading weights:  39%|###9      | 122/311 [00:00<00:01, 120.57it/s]Loading weights:  43%|####3     | 135/311 [00:00<00:01, 117.91it/s]Loading weights:  48%|####7     | 148/311 [00:01<00:01, 116.90it/s]Loading weights:  51%|#####1    | 160/311 [00:01<00:01, 115.61it/s]Loading weights:  55%|#####5    | 172/311 [00:01<00:01, 94.57it/s] Loading weights:  60%|######    | 188/311 [00:01<00:01, 103.49it/s]Loading weights:  64%|######4   | 200/311 [00:01<00:01, 106.68it/s]Loading weights:  68%|######8   | 212/311 [00:01<00:00, 103.56it/s]Loading weights:  72%|#######1  | 223/311 [00:01<00:00, 100.80it/s]Loading weights:  75%|#######5  | 234/311 [00:01<00:00, 101.28it/s]Loading weights:  79%|#######8  | 245/311 [00:02<00:00, 92.71it/s] Loading weights:  82%|########1 | 255/311 [00:02<00:00, 88.44it/s]Loading weights:  85%|########4 | 264/311 [00:02<00:00, 88.53it/s]Loading weights:  88%|########8 | 274/311 [00:02<00:00, 83.11it/s]Loading weights:  92%|#########1| 286/311 [00:02<00:00, 83.14it/s]Loading weights:  95%|#########5| 297/311 [00:02<00:00, 87.97it/s]Loading weights:  98%|#########8| 306/311 [00:02<00:00, 82.42it/s]Loading weights: 100%|##########| 311/311 [00:02<00:00, 109.29it/s]
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+C:\Users\antti\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\nn\modules\module.py:1762: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen3ForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+[   16s] village clk      seed 0
+[   30s] village rnd      seed 0
+[   44s] village nonclk   seed 0
+[   58s] village cclk     seed 0
+[   72s] village clk      seed 1
+[   86s] village rnd      seed 1
+[  100s] village nonclk   seed 1
+[  113s] village cclk     seed 1
+[  127s] village clk      seed 2
+[  141s] village rnd      seed 2
+[  155s] village nonclk   seed 2
+[  169s] village cclk     seed 2
+[  183s] village clk      seed 3
+[  197s] village rnd      seed 3
+[  211s] village nonclk   seed 3
+[  225s] village cclk     seed 3
+[  239s] village clk      seed 4
+[  253s] village rnd      seed 4
+[  267s] village nonclk   seed 4
+[  280s] village cclk     seed 4
+[  294s] village clk      seed 5
+[  308s] village rnd      seed 5
+[  322s] village nonclk   seed 5
+[  335s] village cclk     seed 5
+[  349s] village clk      seed 6
+[  362s] village rnd      seed 6
+[  376s] village nonclk   seed 6
+[  389s] village cclk     seed 6
+[  403s] village clk      seed 7
+[  417s] village rnd      seed 7
+[  431s] village nonclk   seed 7
+[  444s] village cclk     seed 7
+[  458s] village clk      seed 8
+[  471s] village rnd      seed 8
+[  485s] village nonclk   seed 8
+[  498s] village cclk     seed 8
+[  513s] village clk      seed 9
+[  529s] village rnd      seed 9
+[  545s] village nonclk   seed 9
+[  560s] village cclk     seed 9
+[  576s] lamp clk      seed 0
+[  591s] lamp rnd      seed 0
+[  605s] lamp nonclk   seed 0
+[  619s] lamp cclk     seed 0
+[  633s] lamp clk      seed 1
+[  647s] lamp rnd      seed 1
+[  661s] lamp nonclk   seed 1
+[  675s] lamp cclk     seed 1
+[  690s] lamp clk      seed 2
+[  704s] lamp rnd      seed 2
+[  718s] lamp nonclk   seed 2
+[  731s] lamp cclk     seed 2
+[  746s] lamp clk      seed 3
+[  760s] lamp rnd      seed 3
+[  774s] lamp nonclk   seed 3
+[  787s] lamp cclk     seed 3
+[  801s] lamp clk      seed 4
+[  815s] lamp rnd      seed 4
+[  830s] lamp nonclk   seed 4
+[  845s] lamp cclk     seed 4
+[  859s] lamp clk      seed 5
+[  873s] lamp rnd      seed 5
+[  887s] lamp nonclk   seed 5
+[  900s] lamp cclk     seed 5
+[  914s] lamp clk      seed 6
+[  927s] lamp rnd      seed 6
+[  941s] lamp nonclk   seed 6
+[  954s] lamp cclk     seed 6
+[  967s] lamp clk      seed 7
+[  981s] lamp rnd      seed 7
+[  994s] lamp nonclk   seed 7
+[ 1007s] lamp cclk     seed 7
+[ 1020s] lamp clk      seed 8
+[ 1034s] lamp rnd      seed 8
+[ 1048s] lamp nonclk   seed 8
+[ 1061s] lamp cclk     seed 8
+[ 1074s] lamp clk      seed 9
+[ 1088s] lamp rnd      seed 9
+[ 1102s] lamp nonclk   seed 9
+[ 1115s] lamp cclk     seed 9
+[ 1129s] train clk      seed 0
+[ 1143s] train rnd      seed 0
+[ 1156s] train nonclk   seed 0
+[ 1169s] train cclk     seed 0
+[ 1183s] train clk      seed 1
+[ 1197s] train rnd      seed 1
+[ 1211s] train nonclk   seed 1
+[ 1223s] train cclk     seed 1
+[ 1237s] train clk      seed 2
+[ 1251s] train rnd      seed 2
+[ 1265s] train nonclk   seed 2
+[ 1278s] train cclk     seed 2
+[ 1292s] train clk      seed 3
+[ 1306s] train rnd      seed 3
+[ 1319s] train nonclk   seed 3
+[ 1332s] train cclk     seed 3
+[ 1346s] train clk      seed 4
+[ 1360s] train rnd      seed 4
+[ 1374s] train nonclk   seed 4
+[ 1386s] train cclk     seed 4
+[ 1400s] train clk      seed 5
+[ 1414s] train rnd      seed 5
+[ 1428s] train nonclk   seed 5
+[ 1440s] train cclk     seed 5
+[ 1454s] train clk      seed 6
+[ 1468s] train rnd      seed 6
+[ 1482s] train nonclk   seed 6
+[ 1495s] train cclk     seed 6
+[ 1509s] train clk      seed 7
+[ 1523s] train rnd      seed 7
+[ 1537s] train nonclk   seed 7
+[ 1550s] train cclk     seed 7
+[ 1563s] train clk      seed 8
+[ 1577s] train rnd      seed 8
+[ 1591s] train nonclk   seed 8
+[ 1604s] train cclk     seed 8
+[ 1617s] train clk      seed 9
+[ 1631s] train rnd      seed 9
+[ 1645s] train nonclk   seed 9
+[ 1658s] train cclk     seed 9
+done
